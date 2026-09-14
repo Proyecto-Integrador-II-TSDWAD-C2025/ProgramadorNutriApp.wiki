@@ -33,5 +33,5 @@ Entorno de Desarrollo: Visual Studio Code / Android Studio.
 
 Diseño e Identidad: Tipografía Inter, Paleta de colores institucional.
 
-### Bitácora de Reuniones (Dailys)
+## Bitácora de Reuniones (Dailys)
 https://docs.google.com/document/d/1eKrCOPMBW3EHaU4G0SEs6pxKV9wfk0yQS0d7thoiyI8/edit?usp=sharing
