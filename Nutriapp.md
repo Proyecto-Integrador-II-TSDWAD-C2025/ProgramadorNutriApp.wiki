@@ -15,7 +15,7 @@ Tipografía principal: Inter.
 
 Logotipo oficial: Integrado en la interfaz de la plataforma.
 
-### DOCUMENTO DE IDENTIDAD VISUAL
+### Documento de Identidad Visual
 https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing
 
 ## Stack Tecnológico
