@@ -5,10 +5,10 @@ Este apartado documenta el proceso de testing del Sprint 1 del proyecto NutriApp
 
 ## 2. Documentos
 
-📄 **Plan de Pruebas** — alcance, historias de usuario, criterios de aceptación y estrategia de testing
+**Plan de Pruebas** — alcance, historias de usuario, criterios de aceptación y estrategia de testing
 [Ver documento](LINK AQUÍ)
 
-📊 **Planilla de Test Cases** — diseño, ejecución y resultados de los 12 casos de prueba
+**Planilla de Test Cases** — diseño, ejecución y resultados de los 12 casos de prueba
 [Ver planilla](LINK AQUÍ)
 
 ## 3. Módulos probados y estado
