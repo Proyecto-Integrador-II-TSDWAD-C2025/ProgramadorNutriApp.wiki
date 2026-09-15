@@ -1,24 +1,38 @@
-NutriApp es una aplicación movil diseñada para brindar planes personalizados de nutrición y entrenamiento físico, adaptados a las necesidades de cada usuario.
+NutriApp es una aplicación móvil diseñada para brindar planes personalizados de nutrición y entrenamiento físico, adaptados a las necesidades de cada usuario. La plataforma tiene como objetivo principal ayudar a las personas a mejorar su salud y condición física, ya sea aumentando o disminuyendo su masa corporal, mediante recomendaciones específicas basadas en su perfil.
+
+## Objetivo General
+
+Desarrollar una aplicación móvil nativa en Android para la gestión nutricional mediante la arquitectura cliente-servidor, integrando prácticas estrictas de ciberseguridad y testing automatizado para garantizar una administración segura de roles y el acceso confiable a servicios de salud digital en la comunidad durante el año 2026.
+
+## Objetivos Específicos
+
+- **Persistencia y Arquitectura de Datos**: diseñar e implementar el modelo de base de datos relacional en el servidor, complementado con un esquema de almacenamiento local seguro en el dispositivo móvil que garantice la consistencia y persistencia de la información.
+- **API REST y Seguridad Móvil**: consumir la API REST backend implementando protocolos de ciberseguridad robustos en el cliente Android (autenticación, comunicación cifrada mediante HTTPS y control de acceso basado en roles: Usuario, Administrador y Nutricionista).
+- **Interfaz Gráfica e Interacción Asíncrona**: desarrollar la interfaz de usuario nativa en Android (XML/Material Design) integrando peticiones asincrónicas para ofrecer una experiencia fluida y reactiva al consumir los servicios web.
+- **Aseguramiento de Calidad y Testing**: diseñar e implementar una suite de pruebas que asegure la estabilidad, resistencia ante fallos y la protección de datos sensibles.
 
 ## Equipo de Trabajo
-* Johana Vanessa Acosta
-* Fernando Andreoli
-* Ariel Fernandez
-* Tomás Nieto
-* Catalina Rodas
-* Pablo Romero
+
+- Johana Vanessa Acosta — Registro
+- Fernando Andreoli — Login
+- Ariel Fernandez — Splash, Contacto, Mi Plan Alimenticio (administración del repositorio)
+- Tomás Nieto — Mi Rutina
+- Catalina Rodas — Dashboard
+- Pablo Romero — Perfil
 
 ## Identidad Visual
-Paleta de colores: Definida para mantener una estética profesional y limpia acorde al sector de salud y fitness.
+
+Paleta de colores: definida para mantener una estética profesional y limpia acorde al sector de salud y fitness.
 
 Tipografía principal: Inter.
 
-Logotipo oficial: Integrado en la interfaz de la plataforma.
+Logotipo oficial: integrado en la interfaz de la plataforma.
 
 ### Documento de Identidad Visual
 https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing
 
 ## Stack Tecnológico
+
 Las herramientas y tecnologías empleadas en el desarrollo del proyecto son:
 
 Frontend / Vistas: Android (Activities / XML), HTML, CSS, JavaScript / Angular.
@@ -32,6 +46,17 @@ Control de Versiones: Git y GitHub.
 Entorno de Desarrollo: Visual Studio Code / Android Studio.
 
 Diseño e Identidad: Tipografía Inter, Paleta de colores institucional.
+
+## Documentación del Proyecto
+
+### Especificación de Requisitos de Software (IEEE 830)
+https://docs.google.com/... (LINK AQUÍ)
+
+### Plan de Pruebas y Test Cases (Sprint 1)
+Ver página [Testing](Testing) de esta Wiki.
+
+### Plan de Seguridad (Ciberseguridad)
+https://docs.google.com/... (LINK AQUÍ)
 
 ## Bitácora de Reuniones (Dailys)
 https://docs.google.com/document/d/1eKrCOPMBW3EHaU4G0SEs6pxKV9wfk0yQS0d7thoiyI8/edit?usp=sharing
