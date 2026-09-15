@@ -50,13 +50,13 @@ Diseño e Identidad: Tipografía Inter, Paleta de colores institucional.
 ## Documentación del Proyecto
 
 ### Especificación de Requisitos de Software (IEEE 830)
-https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit?usp=sharing&ouid=115913515134276250300&rtpof=true&sd=true
+https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit?rtpof=true&sd=true&tab=t.0
 
 ### Plan de Pruebas y Test Cases (Sprint 1)
 Ver página [Testing](Testing) de esta Wiki.
 
 ### Plan de Seguridad (Ciberseguridad)
-https://docs.google.com/... (LINK AQUÍ)
+https://docs.google.com/document/d/1G9ADx2zFCfAqvY7ie4OxKDWtXbEQtu4D/edit
 
 ## Bitácora de Reuniones (Dailys)
 https://docs.google.com/document/d/1eKrCOPMBW3EHaU4G0SEs6pxKV9wfk0yQS0d7thoiyI8/edit?usp=sharing
