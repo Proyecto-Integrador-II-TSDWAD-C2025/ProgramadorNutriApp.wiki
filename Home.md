@@ -52,6 +52,12 @@ Diseño e Identidad: Tipografía Inter, Paleta de colores institucional.
 ### Especificación de Requisitos de Software (IEEE 830)
 https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit?rtpof=true&sd=true&tab=t.0
 
+## Video de Navegación (Sprint 1)
+
+Recorrido de navegación entre las 8 Activities de la aplicación.
+
+https://drive.google.com/file/d/1sPxGSkXx3gr8MmMe8ypwPvnBfQfO5mfR/view
+
 ### Plan de Pruebas y Test Cases (Sprint 1)
 Ver página [Testing](Testing) de esta Wiki.
 
