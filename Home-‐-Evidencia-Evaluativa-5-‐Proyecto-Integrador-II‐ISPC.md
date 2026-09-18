@@ -9,12 +9,6 @@ Desarrollar una aplicación móvil nativa en Android para la gestión nutriciona
 - **Persistencia y Arquitectura de Datos**: diseñar e implementar el modelo de base de datos relacional en el servidor, complementado con un esquema de almacenamiento local seguro en el dispositivo móvil que garantice la consistencia y persistencia de la información.
 - **API REST y Seguridad Móvil**: consumir la API REST backend implementando protocolos de ciberseguridad robustos en el cliente Android (autenticación, comunicación cifrada mediante HTTPS y control de acceso basado en roles: Usuario, Administrador y Nutricionista).
 - **Interfaz Gráfica e Interacción Asíncrona**: desarrollar la interfaz de usuario nativa en Android (XML/Material Design) integrando peticiones asincrónicas para ofrecer una experiencia fluida y reactiva al consumir los servicios web.
-
-## Bitácora de las reuniones
-Registro de ceremonias implementadas en el Sprint 1. 
-
- [text](url)https://docs.google.com/document/d/1eKrCOPMBW3EHaU4G0SEs6pxKV9wfk0yQS0d7thoiyI8/edit?usp=sharing
-
 - **Aseguramiento de Calidad y Testing**: diseñar e implementar una suite de pruebas que asegure la estabilidad, resistencia ante fallos y la protección de datos sensibles.
 
 ## Equipo de Trabajo
@@ -35,7 +29,7 @@ Tipografía principal: Inter.
 Logotipo oficial: integrado en la interfaz de la plataforma.
 
 ### Documento de Identidad Visual
-https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing
+[text](url)https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing
 
 ## Stack Tecnológico
 
@@ -52,4 +46,9 @@ Control de Versiones: Git y GitHub.
 Entorno de Desarrollo: Visual Studio Code / Android Studio.
 
 Diseño e Identidad: Tipografía Inter, Paleta de colores institucional.
+
+## Bitácora de las reuniones
+Registro de ceremonias implementadas en el Sprint 1. 
+
+ [text](url)https://docs.google.com/document/d/1eKrCOPMBW3EHaU4G0SEs6pxKV9wfk0yQS0d7thoiyI8/edit?usp=sharing
 
