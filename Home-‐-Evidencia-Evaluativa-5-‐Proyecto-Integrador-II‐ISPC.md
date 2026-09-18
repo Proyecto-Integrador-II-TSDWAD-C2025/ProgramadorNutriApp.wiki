@@ -1,4 +1,4 @@
-NutriApp es una aplicación móvil diseñada para brindar planes personalizados de nutrición y entrenamiento físico, adaptados a las necesidades de cada usuario. La plataforma tiene como objetivo principal ayudar a las personas a mejorar su salud y condición física, ya sea aumentando o disminuyendo su masa corporal, mediante recomendaciones específicas basadas en su perfil.
+**NutriApp** es una aplicación móvil diseñada para brindar planes personalizados de nutrición y entrenamiento físico, adaptados a las necesidades de cada usuario. La plataforma tiene como objetivo principal ayudar a las personas a mejorar su salud y condición física, ya sea aumentando o disminuyendo su masa corporal, mediante recomendaciones específicas basadas en su perfil.
 
 ## Objetivo General
 
@@ -9,6 +9,12 @@ Desarrollar una aplicación móvil nativa en Android para la gestión nutriciona
 - **Persistencia y Arquitectura de Datos**: diseñar e implementar el modelo de base de datos relacional en el servidor, complementado con un esquema de almacenamiento local seguro en el dispositivo móvil que garantice la consistencia y persistencia de la información.
 - **API REST y Seguridad Móvil**: consumir la API REST backend implementando protocolos de ciberseguridad robustos en el cliente Android (autenticación, comunicación cifrada mediante HTTPS y control de acceso basado en roles: Usuario, Administrador y Nutricionista).
 - **Interfaz Gráfica e Interacción Asíncrona**: desarrollar la interfaz de usuario nativa en Android (XML/Material Design) integrando peticiones asincrónicas para ofrecer una experiencia fluida y reactiva al consumir los servicios web.
+
+## Bitácora de las reuniones
+Registro de ceremonias implementadas en el Sprint 1. 
+
+ [text](url)https://docs.google.com/document/d/1eKrCOPMBW3EHaU4G0SEs6pxKV9wfk0yQS0d7thoiyI8/edit?usp=sharing
+
 - **Aseguramiento de Calidad y Testing**: diseñar e implementar una suite de pruebas que asegure la estabilidad, resistencia ante fallos y la protección de datos sensibles.
 
 ## Equipo de Trabajo
@@ -47,22 +53,3 @@ Entorno de Desarrollo: Visual Studio Code / Android Studio.
 
 Diseño e Identidad: Tipografía Inter, Paleta de colores institucional.
 
-## Documentación del Proyecto
-
-### Especificación de Requisitos de Software (IEEE 830)
-https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit?rtpof=true&sd=true&tab=t.0
-
-## Video de Navegación (Sprint 1)
-
-Recorrido de navegación entre las 8 Activities de la aplicación.
-
-https://drive.google.com/file/d/1sPxGSkXx3gr8MmMe8ypwPvnBfQfO5mfR/view
-
-### Plan de Pruebas y Test Cases (Sprint 1)
-Ver página [Testing](Testing) de esta Wiki.
-
-### Plan de Seguridad (Ciberseguridad)
-https://docs.google.com/document/d/1G9ADx2zFCfAqvY7ie4OxKDWtXbEQtu4D/edit
-
-## Bitácora de Reuniones (Dailys)
-https://docs.google.com/document/d/1eKrCOPMBW3EHaU4G0SEs6pxKV9wfk0yQS0d7thoiyI8/edit?usp=sharing
