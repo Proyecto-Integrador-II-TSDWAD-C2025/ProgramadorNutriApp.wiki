@@ -50,5 +50,5 @@ Diseño e Identidad: Tipografía Inter, Paleta de colores institucional.
 ## Bitácora de las reuniones
 Registro de ceremonias implementadas en el Sprint 1. 
 
- [text](url)https://docs.google.com/document/d/1eKrCOPMBW3EHaU4G0SEs6pxKV9wfk0yQS0d7thoiyI8/edit?usp=sharing
+ [text](url)
 
