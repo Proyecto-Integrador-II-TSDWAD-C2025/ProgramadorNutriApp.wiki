@@ -52,3 +52,7 @@ Registro de ceremonias implementadas en el Sprint 1.
 
  [text](url)
 
+## Vídeo navegación & Capturas
+
+- 🔗 [Evidencia y Archivo de navegación de la App](https://drive.google.com/file/d/1sPxGSkXx3gr8MmMe8ypwPvnBfQfO5mfR/view)
+- 🔗 [Capturas de las activities. VER ANEXO II](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit)
