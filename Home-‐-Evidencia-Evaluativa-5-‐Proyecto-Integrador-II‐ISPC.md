@@ -47,6 +47,13 @@ Entorno de Desarrollo: Visual Studio Code / Android Studio.
 
 Diseño e Identidad: Tipografía Inter, Paleta de colores institucional.
 
+## Ciberseguridad
+
+El proyecto implementa protocolos de seguridad robustos en la comunicación cliente-servidor y en la gestión de accesos, incluyendo autenticación de usuarios, comunicación cifrada mediante HTTPS y control de acceso basado en roles (Usuario, Administrador y Nutricionista).
+
+### Documento de Ciberseguridad
+[Ver documentación completa](https://docs.google.com/document/d/1G9ADx2zFCfAqvY7ie4OxKDWtXbEQtu4D/edit)
+
 ## Bitácora de las reuniones
 Registro de ceremonias implementadas en el Sprint 1. 
 
