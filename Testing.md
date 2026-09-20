@@ -22,6 +22,8 @@ Este apartado documenta el proceso de testing del Sprint 1 del proyecto NutriApp
 | Tomás Nieto | Mi Rutina | 2 | ✅ Ejecutado — 2 PASS |
 | Pablo Romero | Perfil | 2 | ✅ Ejecutado — 2 PASS |
 
+**Resultado general: 12/12 casos ejecutados, 12/12 PASS.**
+
 ## 4. Criterios de aceptación del Sprint
 Se considera aprobado el Sprint 1 de Testing cuando:
 - Los 12 casos de prueba estén diseñados y ejecutados
@@ -29,11 +31,7 @@ Se considera aprobado el Sprint 1 de Testing cuando:
 - Los casos con status FAIL cuenten con evidencia y comentario explicando la causa
 
 ## 5. Reporte de Bugs
-_Se completa a partir de los casos con status FAIL registrados en la Planilla de Test Cases._
-
-| ID Bug | Módulo | Descripción | Prioridad | Estado |
-|---|---|---|---|---|
-| _Pendiente de cargar según resultados_ | | | | |
+No se registraron bugs durante la ejecución de los 12 casos de prueba del Sprint 1 (12/12 PASS).
 
 ## 6. Entorno de pruebas
 - Dispositivo: Android físico (mínimo API 24)
