@@ -58,7 +58,7 @@ El proyecto implementa protocolos de seguridad robustos en la comunicación clie
 ## Bitácora de las reuniones
 Registro de ceremonias implementadas en el Sprint 1. 
 
- [text](url)
+ formulario de registro con validaciones de campos obligatorios
 
 ## Vídeo navegación & Capturas
 
