@@ -56,9 +56,53 @@ El proyecto implementa protocolos de seguridad robustos en la comunicación clie
 [Ver documentación completa](https://docs.google.com/document/d/1G9ADx2zFCfAqvY7ie4OxKDWtXbEQtu4D/edit)
 
 ## Bitácora de las reuniones
-Registro de ceremonias implementadas en el Sprint 1. 
+# Avances individuales y de equipo — Sprint 1
 
- formulario de registro con validaciones de campos obligatorios
+## Avances individuales
+
+### Ariel Fernandez — Desarrollador / Administrador del repositorio
+**Historias asignadas:** Splash, Contacto, Mi Plan Alimenticio
+- [ ] Splash: [pantalla de carga inicial con logo y transición a Login]
+- [ ] Contacto: [formulario de contacto conectado a la Activity]
+- [ ] Mi Plan Alimenticio: [ consumo de la API de planes desde el backend]
+**Estado general:** [En progreso, no esta conectado con el backend]
+
+### Fernando Andreoli — Desarrollador
+**Historia asignada:** Login
+- [ ] [pantalla de Login con validación de JWT contra el backend]
+**Estado general:** [Completado]
+
+### Johana Vanessa Acosta — Desarrolladora
+**Historia asignada:** Registro
+- [ ] [formulario de registro con validaciones de campos obligatorios]
+**Estado general:** [ Completado]
+
+### Catalina Rodas — Desarrolladora
+**Historia asignada:** Dashboard
+- [ ] DashboardActivity con navegación a Mi Rutina, Mi Plan Alimenticio, Perfil y Contacto
+- [ ] Retorno a la Activity padre implementado según lo pedido en Sprint 1
+- [ ] Diseño responsive y componentes reutilizables con Angular Material (frontend web)
+**Estado general:** [En progreso (aun no se vincula el backend)]
+
+### Tomás Nieto — Desarrollador
+**Historia asignada:** Mi Rutina
+- [ ] [MiRutinaActivity con listado de ejercicios]
+**Estado general:** [Completado]
+
+### Pablo Romero — Desarrollador
+**Historia asignada:** Perfil
+- [ ] [PerfilActivity con edición de datos de usuario]
+**Estado general:** [ Completado]
+
+## Avances de equipo
+
+- **Ceremonias realizadas:** 
+- **Estado del tablero Kanban:** [corregido y actualizado]
+- **Velocity del sprint:** [23 puntos]
+- **Bloqueos o riesgos del equipo:** [dependencia entre Dashboard y las demás Activities para las pruebas de navegación]
+
+- **Próximos pasos:** [ integrar testing end-to-end de la navegación entre Activities antes del cierre]
+
 
 ## Vídeo navegación & Capturas
 
