@@ -55,10 +55,9 @@ El proyecto implementa protocolos de seguridad robustos en la comunicación clie
 ### Documento de Ciberseguridad
 [Ver documentación completa](https://docs.google.com/document/d/1G9ADx2zFCfAqvY7ie4OxKDWtXbEQtu4D/edit)
 
-## Bitácora de las reuniones
 # Avances individuales y de equipo — Sprint 1
 
-## Avances individuales
+# Avances individuales
 
 ### Ariel Fernandez — Desarrollador / Administrador del repositorio
 **Historias asignadas:** Splash, Contacto, Mi Plan Alimenticio
