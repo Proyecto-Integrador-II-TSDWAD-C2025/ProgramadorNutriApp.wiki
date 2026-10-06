@@ -115,7 +115,7 @@ Al finalizar la integración se ejecutarán también las pruebas de regresión c
 ## Documentación
 
 - [Plan de Pruebas — Sprint 2](PEGAR_LINK_AQUI)
-- [Planilla Test Case — Sprint 2](https://docs.google.com/spreadsheets/d/1ytKWjt0-Ublw-lCwzfNQNx2y_HFLGK-U/edit?usp=sharing&ouid=106331941533231691627&rtpof=true&sd=true)
+- [Planilla Test Case — Sprint 2](https://drive.google.com/file/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/view?usp=sharing)
 - [Evidencias de ejecución](PEGAR_LINK_AQUI)
 - [Evidencias de accesibilidad](PEGAR_LINK_AQUI)
 - [Evidencias de Appium](PEGAR_LINK_AQUI)
