@@ -42,62 +42,80 @@ No se registraron bugs durante la ejecución de los 12 casos de prueba del Sprin
 
 ## Plan de Pruebas
 
-Durante el Sprint 2 se amplía el Plan de Pruebas realizado en el Sprint 1.
+Durante el Sprint 2 se continúa el trabajo de Testing realizado en el Sprint 1.
 
-En esta etapa se incorporan pruebas sobre la integración real de la aplicación Android con la API REST desarrollada en Django, además de pruebas de regresión para verificar que las funcionalidades aprobadas anteriormente continúen funcionando correctamente. :chatgpt-content-reference{index="0"}
+En esta etapa se incorporan pruebas sobre la integración real de la aplicación Android con la API REST desarrollada en Django y la base de datos remota.
 
-## Alcance
+También se vuelven a ejecutar funcionalidades aprobadas en el Sprint 1 para verificar que la integración con el backend no haya generado errores o regresiones.
 
-Las pruebas incluyen:
+## Alcance de las pruebas
 
-- Login y registro con backend.
+Durante este Sprint se evalúan:
+
+- Login y registro de usuarios.
+- Dashboard y navegación.
 - Perfil de usuario.
 - Mi Rutina.
 - Mi Plan Alimenticio.
-- Roles y permisos.
+- Integración Android con API REST.
 - Persistencia de datos.
+- Roles y permisos.
 - Seguridad de sesión.
-- Comunicación HTTPS.
 - Pruebas de regresión.
-- Pruebas automatizadas.
-- Appium.
 - Accesibilidad.
+- Automatización mediante Appium.
 
-## Estrategia
+## Enfoque de pruebas
 
-Se utilizan:
+Se utilizan pruebas manuales y automatizadas.
 
-- Pruebas manuales.
-- Pruebas unitarias con JUnit.
-- Pruebas instrumentadas con AndroidJUnitRunner.
-- Pruebas automatizadas del backend con Django TestCase.
-- Pruebas de integración Android → API → MySQL.
+Las pruebas incluyen:
+
+- Pruebas funcionales.
+- Pruebas de regresión.
+- Pruebas de integración.
+- Pruebas unitarias Android.
+- Pruebas instrumentadas Android.
+- Pruebas automatizadas del backend.
+- Pruebas de accesibilidad.
 - Pruebas End-to-End con Appium.
 
 ## Casos de Prueba
 
-Se mantiene la misma estructura utilizada en Sprint 1:
+Se mantiene la misma estructura de Test Cases utilizada durante el Sprint 1.
 
-**ID, Título, Descripción, Precondiciones, Datos de Prueba, Pasos, Resultado Esperado, Status, Prioridad, Etiquetas, Evidencia, Diseñado por, Ejecutado por, Fecha, Resultado Obtenido y Comentarios.** :chatgpt-content-reference{index="1"}
+Los casos se documentan indicando:
 
-Los casos se encuentran documentados en la planilla:
+**ID, Título, Descripción, Precondiciones, Datos de Prueba, Pasos, Resultado Esperado, Status, Prioridad, Etiquetas, Evidencia, Diseñado por, Ejecutado por, Fecha de Ejecución, Resultado Obtenido y Comentarios.**
 
-**Planilla Test Case - NutriApp Sprint 2.xlsx**
+Los casos que dependen de funcionalidades todavía no integradas permanecen con estado **PENDIENTE** hasta que puedan ser ejecutados sobre la versión integrada.
 
 ## Evidencias actuales
 
-- Backend Django: **25 tests — OK**
-- Tests unitarios Android: **BUILD SUCCESSFUL**
-- SessionManager instrumentado: **2 tests — OK**
-- Perfil GET desde API: **PASS**
-- Perfil PUT hacia API: **PASS**
-- Persistencia en MySQL: **PASS**
-- Comunicación HTTPS con Railway: **PASS**
+Hasta el momento se obtuvieron las siguientes evidencias:
+
+- Backend Django: **25 tests ejecutados — OK**
+- Pruebas unitarias Android: **BUILD SUCCESSFUL**
+- Pruebas instrumentadas de SessionManager: **2 tests — OK**
+- Guardado de Perfil mediante API: **PASS**
+- Recuperación de Perfil mediante API: **PASS**
+- Persistencia de datos en MySQL: **PASS**
+- Comunicación mediante HTTPS con Railway: **PASS**
 
 ## Estado actual
 
 El Testing del Sprint 2 se encuentra **EN PROGRESO**.
 
-Los casos restantes se ejecutarán cuando las funcionalidades de Login, Registro, Dashboard, Mi Rutina y Mi Plan Alimenticio estén integradas en `develop`.
+Las pruebas restantes se completarán a medida que las funcionalidades de los distintos módulos sean integradas en la rama `develop`.
 
-Una vez finalizada la integración se realizarán también las pruebas de regresión, Appium y accesibilidad.
+Al finalizar la integración se ejecutarán también las pruebas de regresión completas, accesibilidad y automatización con Appium.
+
+---
+
+## Documentación
+
+- [Plan de Pruebas — Sprint 2](PEGAR_LINK_AQUI)
+- [Planilla Test Case — Sprint 2](https://docs.google.com/spreadsheets/d/1ytKWjt0-Ublw-lCwzfNQNx2y_HFLGK-U/edit?usp=sharing&ouid=106331941533231691627&rtpof=true&sd=true)
+- [Evidencias de ejecución](PEGAR_LINK_AQUI)
+- [Evidencias de accesibilidad](PEGAR_LINK_AQUI)
+- [Evidencias de Appium](PEGAR_LINK_AQUI)
