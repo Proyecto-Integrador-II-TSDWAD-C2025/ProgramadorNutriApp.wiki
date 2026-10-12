@@ -68,7 +68,8 @@ Ver [Testing actualizado](Testing). La integración no equivale a deploy,
 accesibilidad manual aprobada ni APK final firmado.
 
 Plan de pruebas, README y guía de seguridad/accesibilidad actualizados para
-revisión en el [PR #63](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/63).
+revisión en el [PR #64](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/64),
+desde `feature/PabloRomero` (reemplaza al PR #63, cerrado sin merge).
 Incluye dos comprobaciones estructurales adicionales: **8/8 pruebas de Perfil
 aprobadas dos veces** en dispositivo, con HTTP simulado. No acredita TalkBack
 ni fuente ampliada; el PR sigue pendiente de integración.

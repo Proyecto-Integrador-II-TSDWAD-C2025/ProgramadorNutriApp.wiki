@@ -222,7 +222,9 @@ Review, Retrospective ni estimaciones del equipo. Esos registros de Sprint 2
 deben completarse con evidencia real y vincular requisitos/IEEE830, issues y PRs.
 
 Plan breve, README, seguridad y accesibilidad se publican en el
-[PR #63](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/63).
+[PR #64](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/64),
+desde `feature/PabloRomero`. El PR #63 se cerró sin merge; los mismos commits
+se incorporaron a la rama de Pablo por fast-forward, sin reescribir historial.
 La ampliación de Perfil suma ocho pruebas aprobadas dos veces; conserva la
 salida de un intento fallido y la corrección de sincronización del test.
 Es una propuesta en revisión, no un merge ni una aprobación manual de accesibilidad.
