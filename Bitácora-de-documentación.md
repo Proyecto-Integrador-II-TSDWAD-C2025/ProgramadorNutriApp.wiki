@@ -206,3 +206,23 @@ El equipo analizó su desempeño durante el Sprint 1 utilizando la técnica "Lo 
 ## Paleta de colores y tipografía
 
 Ver documento de referencia: [Paleta de colores y tipografía](https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing)
+
+## Actualización técnica de documentación — 12/10/2026
+
+Se actualizaron los resultados de Testing y los pendientes de Sprint 2 a partir
+del código y las ejecuciones verificadas: 40 tests backend aislados, 31 unitarios
+Android y seis pruebas funcionales instrumentadas de Perfil en dispositivo.
+Se enlazan el registro y la salida real de Perfil; accesibilidad manual,
+Appium y regresión productiva permanecen pendientes.
+
+Se aclara que la autenticación actual usa tokens DRF, no JWT con expiración de
+24 horas. Los registros históricos de Sprint 1 no se sobrescriben.
+Esta entrada **no es un acta de ceremonia**: no acredita asistentes, Daily,
+Review, Retrospective ni estimaciones del equipo. Esos registros de Sprint 2
+deben completarse con evidencia real y vincular requisitos/IEEE830, issues y PRs.
+
+Plan breve, README, seguridad y accesibilidad se publican en el
+[PR #63](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/63).
+La ampliación de Perfil suma ocho pruebas aprobadas dos veces; conserva la
+salida de un intento fallido y la corrección de sincronización del test.
+Es una propuesta en revisión, no un merge ni una aprobación manual de accesibilidad.

@@ -92,15 +92,20 @@ Los casos que dependen de funcionalidades todavía no integradas permanecen con 
 
 ## Evidencias actuales
 
-Hasta el momento se obtuvieron las siguientes evidencias:
+Actualización verificada al **12/10/2026**, tras integrar el PR móvil #62:
 
-- Backend Django: **25 tests ejecutados — OK**
-- Pruebas unitarias Android: **BUILD SUCCESSFUL**
-- Pruebas instrumentadas de SessionManager: **2 tests — OK**
-- Guardado de Perfil mediante API: **PASS**
-- Recuperación de Perfil mediante API: **PASS**
-- Persistencia de datos en MySQL: **PASS**
-- Comunicación mediante HTTPS con Railway: **PASS**
+| Prueba | Resultado y alcance |
+|---|---|
+| Backend Django | **40/40 PASS**, repetidos el 12/10 en SQLite aislado; no valida MySQL de producción |
+| Unitarias Android | **31/31 PASS** |
+| Funcionales instrumentadas de Perfil | **6/6 PASS**, dos ejecuciones en Samsung SM-A217M/Android 12; HTTP simulado, sin Railway |
+| Ampliación de Perfil en PR #63 | **8/8 PASS** dos veces (6 funcionales + 2 estructurales); propuesta todavía no integrada a develop |
+| SessionManager instrumentado | Antecedente documentado: **2/2 PASS**; no repetido en esta actualización |
+| Perfil/API, MySQL y HTTPS | PASS declarado en el registro anterior; falta repetir y enlazar evidencia sobre la versión final |
+
+[Registro de Perfil](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/blob/develop/docs/EVIDENCIA_PERFIL_DISPOSITIVO_2026-10-12.md)
+y [salida real del runner](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/blob/develop/docs/PERFIL_ANDROIDJUNIT_2026-10-12.txt).
+Los tests de pantalla no reemplazan Appium, TalkBack ni integración con MySQL.
 
 ## Estado actual
 
@@ -114,8 +119,18 @@ Al finalizar la integración se ejecutarán también las pruebas de regresión c
 
 ## Documentación
 
-- [Plan de Pruebas — Sprint 2](PEGAR_LINK_AQUI)
 - [Planilla Test Case — Sprint 2](https://drive.google.com/file/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/view?usp=sharing)
-- [Evidencias de ejecución](PEGAR_LINK_AQUI)
-- [Evidencias de accesibilidad](PEGAR_LINK_AQUI)
-- [Evidencias de Appium](PEGAR_LINK_AQUI)
+- [Evidencia ejecutada de Perfil](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/blob/develop/docs/EVIDENCIA_PERFIL_DISPOSITIVO_2026-10-12.md)
+- [Plan de Pruebas — Sprint 2](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/blob/30c52a657fd61584dc31bc2c60e7bbb754756d49/docs/PLAN_PRUEBAS_SPRINT2.md)
+- [Guía/checklist de accesibilidad de Perfil](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/blob/30c52a657fd61584dc31bc2c60e7bbb754756d49/docs/ACCESIBILIDAD_PERFIL.md)
+- [Evidencia de las ocho pruebas de Perfil](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/blob/30c52a657fd61584dc31bc2c60e7bbb754756d49/docs/EVIDENCIA_ACCESIBILIDAD_PERFIL_2026-10-12.md)
+- Evidencia manual de accesibilidad: **PENDIENTE**, no ejecutada; no confundir con revisión XML o tests funcionales.
+- Evidencia Appium: **PENDIENTE**, depende del login real y de revisar entorno/selectores.
+
+El plan, la guía y la ampliación de Perfil están publicados para revisión en
+el [PR #63](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/63),
+todavía sin mergear. Los enlaces fijan el commit para conservar trazabilidad.
+
+Por caso, adjuntar commit/APK, dispositivo, fecha, ejecutor, resultado y evidencia
+sin credenciales ni datos personales reales. Conservar los fallos y bloqueos;
+no marcar PASS a partir de una compilación exitosa.

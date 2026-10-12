@@ -55,6 +55,24 @@ El proyecto implementa protocolos de seguridad robustos en la comunicación clie
 ### Documento de Ciberseguridad
 [Ver documentación completa](https://docs.google.com/document/d/1G9ADx2zFCfAqvY7ie4OxKDWtXbEQtu4D/edit)
 
+### Actualización técnica — Sprint 2 (12/10/2026)
+
+La API actual usa **TokenAuthentication de DRF**, no JWT; no hay expiración
+automática de 24 horas. Las referencias a JWT que aparecen en los registros
+históricos no describen la implementación actual. Login/registro móviles
+siguen pendientes de integración por sus responsables.
+
+Perfil y su evidencia de seis pruebas de pantalla aprobadas están en `develop`
+por el [PR #62](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/62).
+Ver [Testing actualizado](Testing). La integración no equivale a deploy,
+accesibilidad manual aprobada ni APK final firmado.
+
+Plan de pruebas, README y guía de seguridad/accesibilidad actualizados para
+revisión en el [PR #63](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/63).
+Incluye dos comprobaciones estructurales adicionales: **8/8 pruebas de Perfil
+aprobadas dos veces** en dispositivo, con HTTP simulado. No acredita TalkBack
+ni fuente ampliada; el PR sigue pendiente de integración.
+
 # Avances individuales y de equipo — Sprint 1
 
 # Avances individuales
