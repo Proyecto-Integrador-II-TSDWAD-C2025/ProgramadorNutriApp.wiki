@@ -1,128 +1,56 @@
- # Evidencia Evaluativa 5 ‐Proyecto Integrador II‐ISPC
-**NutriApp** es una aplicación móvil diseñada para brindar planes personalizados de nutrición y entrenamiento físico, adaptados a las necesidades de cada usuario. La plataforma tiene como objetivo principal ayudar a las personas a mejorar su salud y condición física, ya sea aumentando o disminuyendo su masa corporal, mediante recomendaciones específicas basadas en su perfil.
+# NutriApp - Proyecto Integrador II
 
-## Objetivo General
+NutriApp es una plataforma para la gestión de información nutricional y de
+entrenamiento. Su aplicación Android reúne el perfil personal, los planes
+alimenticios y las rutinas de ejercicios, con acceso al backend mediante
+una API REST.
 
-Desarrollar una aplicación móvil nativa en Android para la gestión nutricional mediante la arquitectura cliente-servidor, integrando prácticas estrictas de ciberseguridad y testing automatizado para garantizar una administración segura de roles y el acceso confiable a servicios de salud digital en la comunidad durante el año 2026.
+Proyecto desarrollado por el equipo TERACODE para el Instituto Superior
+Politécnico Córdoba (ISPC), en la Tecnicatura Superior en Desarrollo Web y
+Aplicaciones Digitales.
 
-## Objetivos Específicos
+## Objetivos
 
-- **Persistencia y Arquitectura de Datos**: diseñar e implementar el modelo de base de datos relacional en el servidor, complementado con un esquema de almacenamiento local seguro en el dispositivo móvil que garantice la consistencia y persistencia de la información.
-- **API REST y Seguridad Móvil**: consumir la API REST backend implementando protocolos de ciberseguridad robustos en el cliente Android (autenticación, comunicación cifrada mediante HTTPS y control de acceso basado en roles: Usuario, Administrador y Nutricionista).
-- **Interfaz Gráfica e Interacción Asíncrona**: desarrollar la interfaz de usuario nativa en Android (XML/Material Design) integrando peticiones asincrónicas para ofrecer una experiencia fluida y reactiva al consumir los servicios web.
-- **Aseguramiento de Calidad y Testing**: diseñar e implementar una suite de pruebas que asegure la estabilidad, resistencia ante fallos y la protección de datos sensibles.
+- Organizar nutrición y entrenamiento en una interfaz móvil.
+- Integrar Android con el backend y la base de datos remota.
+- Gestionar usuarios, planes y accesos según el rol.
+- Incorporar validaciones, accesibilidad y protección de datos.
+- Documentar requisitos, desarrollo, pruebas y distribución.
 
-## Equipo de Trabajo
+## Alcance funcional
 
-- Johana Vanessa Acosta — Registro
-- Fernando Andreoli — Login
-- Ariel Fernandez — Splash, Contacto, Mi Plan Alimenticio (administración del repositorio)
-- Tomás Nieto — Mi Rutina
-- Catalina Rodas — Dashboard
-- Pablo Romero — Perfil
+Registro y acceso, panel principal, perfil, gestión de usuarios y planes,
+alimentación, rutinas, registro de actividades completadas, contacto y multimedia.
 
-## Identidad Visual
+El cierre de la integración y la validación final están pendientes.
+Esta descripción presenta el alcance; no certifica la aprobación de
+todos los recorridos del producto.
 
-Paleta de colores: definida para mantener una estética profesional y limpia acorde al sector de salud y fitness.
+## Arquitectura
 
-Tipografía principal: Inter.
+```text
+Android (Java / XML) -> API REST por HTTPS -> Django REST Framework -> MySQL
+```
 
-Logotipo oficial: integrado en la interfaz de la plataforma.
+El ecosistema incorpora también un cliente web Angular.
+La API utiliza Token Authentication de Django REST Framework.
+Los permisos se comprueban en el servidor, además de reflejarse en la interfaz.
 
-### Documento de Identidad Visual
-[text](url)https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing
+## Documentación
 
-## Stack Tecnológico
+- [Sprint 2: alcance y criterios de entrega](Sprint-2-‐Conexión-Backend,-CRUDs-y-Calidad)
+- [Testing: estrategia y registros](Testing)
+- [Documentación y entrega: enlaces y pendientes](Documentación-y-entrega)
+- [Bitácora del proyecto](Bitácora-de-documentación)
 
-Las herramientas y tecnologías empleadas en el desarrollo del proyecto son:
+## Repositorios
 
-Frontend / Vistas: Android (Activities / XML), HTML, CSS, JavaScript / Angular.
+- [Android e instrucciones de instalación](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp)
+- [Backend y cliente web](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/Programador-Web-TSDWAD-C2025)
 
-Backend: Python (Django / Django REST Framework).
+## Equipo TERACODE
 
-Base de Datos: MySQL.
+Ariel Fernandez, Fernando Andreoli, Johana Vanessa Acosta,
+Ma. Catalina Rodas, Tomás Nieto y Pablo Romero.
 
-Control de Versiones: Git y GitHub.
-
-Entorno de Desarrollo: Visual Studio Code / Android Studio.
-
-Diseño e Identidad: Tipografía Inter, Paleta de colores institucional.
-
-## Ciberseguridad
-
-El proyecto implementa protocolos de seguridad robustos en la comunicación cliente-servidor y en la gestión de accesos, incluyendo autenticación de usuarios, comunicación cifrada mediante HTTPS y control de acceso basado en roles (Usuario, Administrador y Nutricionista).
-
-### Documento de Ciberseguridad
-[Ver documentación completa](https://docs.google.com/document/d/1G9ADx2zFCfAqvY7ie4OxKDWtXbEQtu4D/edit)
-
-### Actualización técnica — Sprint 2 (12/10/2026)
-
-La API actual usa **TokenAuthentication de DRF**, no JWT; no hay expiración
-automática de 24 horas. Las referencias a JWT que aparecen en los registros
-históricos no describen la implementación actual. Login/registro móviles
-siguen pendientes de integración por sus responsables.
-
-Perfil y su evidencia de seis pruebas de pantalla aprobadas están en `develop`
-por el [PR #62](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/62).
-Ver [Testing actualizado](Testing). La integración no equivale a deploy,
-accesibilidad manual aprobada ni APK final firmado.
-
-Plan de pruebas, README y guía de seguridad/accesibilidad actualizados para
-revisión en el [PR #64](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/64),
-desde `feature/PabloRomero` (reemplaza al PR #63, cerrado sin merge).
-Incluye dos comprobaciones estructurales adicionales: **8/8 pruebas de Perfil
-aprobadas dos veces** en dispositivo, con HTTP simulado. No acredita TalkBack
-ni fuente ampliada; el PR sigue pendiente de integración.
-
-# Avances individuales y de equipo — Sprint 1
-
-# Avances individuales
-
-### Ariel Fernandez — Desarrollador / Administrador del repositorio
-**Historias asignadas:** Splash, Contacto, Mi Plan Alimenticio
-- [ ] Splash: [pantalla de carga inicial con logo y transición a Login]
-- [ ] Contacto: [formulario de contacto conectado a la Activity]
-- [ ] Mi Plan Alimenticio: [ consumo de la API de planes desde el backend]
-**Estado general:** [En progreso, no esta conectado con el backend]
-
-### Fernando Andreoli — Desarrollador
-**Historia asignada:** Login
-- [ ] [pantalla de Login con validación de JWT contra el backend]
-**Estado general:** [Completado]
-
-### Johana Vanessa Acosta — Desarrolladora
-**Historia asignada:** Registro
-- [ ] [formulario de registro con validaciones de campos obligatorios]
-**Estado general:** [ Completado]
-
-### Catalina Rodas — Desarrolladora
-**Historia asignada:** Dashboard
-- [ ] DashboardActivity con navegación a Mi Rutina, Mi Plan Alimenticio, Perfil y Contacto
-- [ ] Retorno a la Activity padre implementado según lo pedido en Sprint 1
-- [ ] Diseño responsive y componentes reutilizables con Angular Material (frontend web)
-**Estado general:** [En progreso (aun no se vincula el backend)]
-
-### Tomás Nieto — Desarrollador
-**Historia asignada:** Mi Rutina
-- [ ] [MiRutinaActivity con listado de ejercicios]
-**Estado general:** [Completado]
-
-### Pablo Romero — Desarrollador
-**Historia asignada:** Perfil
-- [ ] [PerfilActivity con edición de datos de usuario]
-**Estado general:** [ Completado]
-
-## Avances de equipo
-
-- **Ceremonias realizadas:** 
-- **Estado del tablero Kanban:** [corregido y actualizado]
-- **Velocity del sprint:** [23 puntos]
-- **Bloqueos o riesgos del equipo:** [dependencia entre Dashboard y las demás Activities para las pruebas de navegación]
-
-- **Próximos pasos:** [ integrar testing end-to-end de la navegación entre Activities antes del cierre]
-
-
-## Vídeo navegación & Capturas
-
-- 🔗 [Evidencia y Archivo de navegación de la App](https://drive.google.com/file/d/1sPxGSkXx3gr8MmMe8ypwPvnBfQfO5mfR/view)
-- 🔗 [Capturas de las activities. VER ANEXO II](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit)
+Última actualización documental: 12/10/2026.

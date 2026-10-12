@@ -5,6 +5,10 @@
 **Duración:** 2 semanas (del 04/09 al 20/09)
 **Objetivo del Sprint:** Validar el flujo de registro de usuario y la interfaz de inicio de sesión.
 
+Este registro corresponde al Sprint 1. No certifica el cierre del Sprint 2.
+La revisión de coherencia de las actas históricas y la incorporación de los
+registros reales del Sprint 2 permanecen pendientes.
+
 ---
 
 ## Sprint Planning (Planificación del Sprint)
@@ -207,24 +211,14 @@ El equipo analizó su desempeño durante el Sprint 1 utilizando la técnica "Lo 
 
 Ver documento de referencia: [Paleta de colores y tipografía](https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing)
 
-## Actualización técnica de documentación — 12/10/2026
+## Documentación del Sprint 2
 
-Se actualizaron los resultados de Testing y los pendientes de Sprint 2 a partir
-del código y las ejecuciones verificadas: 40 tests backend aislados, 31 unitarios
-Android y seis pruebas funcionales instrumentadas de Perfil en dispositivo.
-Se enlazan el registro y la salida real de Perfil; accesibilidad manual,
-Appium y regresión productiva permanecen pendientes.
+PENDIENTE incorporar los registros reales de Planning, Daily, Review,
+Retrospective y estimaciones del equipo, con fechas, participantes, acuerdos
+y referencias a las historias correspondientes.
 
-Se aclara que la autenticación actual usa tokens DRF, no JWT con expiración de
-24 horas. Los registros históricos de Sprint 1 no se sobrescriben.
-Esta entrada **no es un acta de ceremonia**: no acredita asistentes, Daily,
-Review, Retrospective ni estimaciones del equipo. Esos registros de Sprint 2
-deben completarse con evidencia real y vincular requisitos/IEEE830, issues y PRs.
+El detalle de resultados y capturas se mantiene en la planilla de Testing.
+Esta bitácora documenta la gestión del proyecto y los acuerdos del equipo.
 
-Plan breve, README, seguridad y accesibilidad se publican en el
-[PR #64](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/64),
-desde `feature/PabloRomero`. El PR #63 se cerró sin merge; los mismos commits
-se incorporaron a la rama de Pablo por fast-forward, sin reescribir historial.
-La ampliación de Perfil suma ocho pruebas aprobadas dos veces; conserva la
-salida de un intento fallido y la corrección de sincronización del test.
-Es una propuesta en revisión, no un merge ni una aprobación manual de accesibilidad.
+Consultar [Documentación y entrega](Documentación-y-entrega) para el checklist
+general y los documentos pendientes de publicación.
