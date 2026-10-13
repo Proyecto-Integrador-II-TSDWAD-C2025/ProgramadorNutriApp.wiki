@@ -13,7 +13,7 @@ PENDIENTE identifica lo que falta completar, revisar o publicar.
 | Identidad visual | [Documento registrado](https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing) | PENDIENTE verificar acceso y correspondencia con la versión final |
 | Plan de ciberseguridad | [Antecedente registrado](https://docs.google.com/document/d/1G9ADx2zFCfAqvY7ie4OxKDWtXbEQtu4D/edit) | PENDIENTE actualización al Sprint 2 y revisión de controles y riesgos |
 | Plan de pruebas final | [Estrategia general](Testing) | PENDIENTE enlace al documento final |
-| Casos y evidencias | [Planilla del Sprint 2](https://drive.google.com/file/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/view?usp=sharing) | PENDIENTE completar resultados y capturas |
+| Casos y evidencias | [Planilla editable del Sprint 2](https://docs.google.com/spreadsheets/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/edit) | PENDIENTE completar resultados y capturas |
 | Accesibilidad | Alcance incluido en Testing | PENDIENTE informe y evidencias de revisión manual |
 | Appium | Suite incluida en el repositorio | PENDIENTE informe de ejecución end-to-end |
 | Actas y bitácora del Sprint 2 | [Bitácora](Bitácora-de-documentación) | PENDIENTE registros reales de Planning, Daily, Review y Retrospective; revisar coherencia histórica |

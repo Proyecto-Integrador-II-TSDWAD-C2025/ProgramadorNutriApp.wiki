@@ -35,7 +35,7 @@ ejecución no se considera aprobado.
 |---|---|---|
 | Plan de pruebas del Sprint 1 | [Documento](https://drive.google.com/file/d/1Qos0cnZk1Lb0NkQ_ibW_BIWF8i_u8Hds/view?usp=sharing) | Antecedente histórico |
 | Casos del Sprint 1 | [Planilla](https://docs.google.com/spreadsheets/d/1AW6dkT5VOpjQKgdY5jqfWcHJELs9N05n/edit?usp=sharing) | Antecedente histórico |
-| Casos del Sprint 2 | [Planilla](https://drive.google.com/file/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/view?usp=sharing) | PENDIENTE completar resultados y capturas de cierre |
+| Casos del Sprint 2 | [Planilla editable](https://docs.google.com/spreadsheets/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/edit) | PENDIENTE completar resultados y capturas de cierre |
 | Plan de pruebas final del Sprint 2 | Sin enlace definitivo | PENDIENTE publicación |
 | Informe de accesibilidad | Sin enlace definitivo | PENDIENTE ejecución y documentación de cierre |
 | Informe de Appium | Sin enlace definitivo | PENDIENTE ejecución y documentación de cierre |
