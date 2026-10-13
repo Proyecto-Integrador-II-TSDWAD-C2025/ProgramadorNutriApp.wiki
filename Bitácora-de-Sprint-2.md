@@ -12,13 +12,13 @@ Fecha: 12/10/2026
 
 Demostración del Incremento:
 
-Login seguro con persistencia de token y redirección por roles.
+* Login seguro con persistencia de token y redirección por roles.
 
-Consumo en vivo de los CRUDs de usuarios y planes con todos los estados de UI (carga, éxito, vacío y error).
+* Consumo en vivo de los CRUDs de usuarios y planes con todos los estados de UI (carga, éxito, vacío y error).
 
-Módulos funcionales de rutina y plan alimenticio con prevención de solicitudes duplicadas.
+* Módulos funcionales de rutina y plan alimenticio con prevención de solicitudes duplicadas.
 
-Ejecución exitosa del smoke test automatizado con Appium.
+* Ejecución exitosa del smoke test automatizado con Appium.
 
 🔄 3.4. Sprint Retrospective (Idea Board)
 
