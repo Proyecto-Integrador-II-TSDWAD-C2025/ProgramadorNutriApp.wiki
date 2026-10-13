@@ -1,3 +1,21 @@
+# Ceremonias y bitácora · Sprint 2
+
+[Sprint 2](Sprint-2-‐Conexión-Backend,-CRUDs-y-Calidad) · [Bitácora Sprint 1](Bitácora-de-documentación)
+
+## Planning y seguimiento inicial
+
+El [documento de trabajo del equipo](https://docs.google.com/document/d/12oILFmKdcksfxa5CtFf4ONQf-1IEPANeMz88C94AGsU/edit)
+registra Planning del 28/09/2026 y resúmenes de seguimiento de las semanas 1
+y 2. **PENDIENTE** consolidar aquí los acuerdos, estimaciones, historias y
+registros diarios con sus fechas y participantes.
+
+Las siguientes notas se conservan como registro aportado por el equipo.
+Las afirmaciones sobre pruebas, Appium y APK deben respaldarse en
+[Testing Sprint 2](Testing-Sprint-2) y [Entrega](Documentación-y-entrega);
+una mención en un acta no sustituye un reporte de ejecución.
+
+## Daily · Seguimiento de la semana 3
+
 Semana 3 (10 Oct - 13 Oct)
 
 Integrantes: Johana Acosta - Fernando Andreoli - Ariel Fernandez - Tomas Nieto - Catalina Rodas - Pablo Romero
@@ -6,7 +24,7 @@ Plataforma empleada: Discord
 
 Ejecución de pruebas funcionales, automatización con Appium, solución de incidencias de accesibilidad y empaquetado de APK Release.
 
-🔍 3.3. Sprint Review
+## Sprint Review
 
 Fecha: 12/10/2026
 
@@ -20,7 +38,7 @@ Demostración del Incremento:
 
 * Ejecución exitosa del smoke test automatizado con Appium.
 
-🔄 3.4. Sprint Retrospective (Idea Board)
+## Sprint Retrospective · Idea Board
 
 Tablero de Retrospectiva: [Ver IdeaBoardz de Nutriapp](https://ideaboardz.com/for/Nutriapp/5836314)
 

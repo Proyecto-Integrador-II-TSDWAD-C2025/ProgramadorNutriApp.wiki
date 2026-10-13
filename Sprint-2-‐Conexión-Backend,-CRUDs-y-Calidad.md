@@ -1,5 +1,18 @@
 # Sprint 2 - Integración, CRUD y calidad
 
+[Inicio](Home) · [Sprint 1](Sprint-1) · [Documentación general](Documentación-general)
+
+## Documentación del sprint
+
+| Sección | Documentación |
+|---|---|
+| [Testing](Testing-Sprint-2) | Mínimos, planilla editable, reportes, bugs y trazabilidad |
+| [Accesibilidad](Accesibilidad-Sprint-2) | Chequeos automatizados, Scanner y hallazgos |
+| [Appium](Appium-Sprint-2) | Suite E2E y evidencia pendiente; ampliación del mínimo |
+| [Ciberseguridad](Ciberseguridad-Sprint-2) | Políticas, responsables, frecuencias, permisos, logs y pruebas |
+| [Ceremonias Scrum](Bitácora-de-Sprint-2) | Planning, Daily, Review y Retrospective |
+| [Entrega y distribución](Documentación-y-entrega) | IEEE 830 final, release/APK, despliegue y videos |
+
 ## Objetivo
 
 Evolucionar la interfaz navegable del Sprint 1 hacia una aplicación Android
@@ -26,7 +39,7 @@ regresión por rol y la validación del despliegue requieren cierre.
 2. La API valida permisos y mantiene el aislamiento entre cuentas.
 3. Los cambios persisten en el entorno remoto aprobado.
 4. Los errores se comunican sin cierres inesperados ni confirmaciones falsas.
-5. Las pruebas y revisiones de accesibilidad cuentan con registros y evidencias.
+5. Las pruebas y revisiones de accesibilidad cuentan con registros y evidencias conforme al mínimo docente aplicable; las ampliaciones se identifican por separado.
 6. La documentación refleja la versión entregada y sus limitaciones.
 7. El APK firmado instala correctamente y utiliza el backend HTTPS aprobado.
 8. La versión aprobada se publica en `main` y se enlazan APK y video grupal final.
@@ -42,8 +55,13 @@ la revisión del incremento.
 
 Entrega prevista: **13/10/2026 a las 23:59**, hora de Argentina.
 
+La consigna general y su PDF de mínimos contienen otras fechas y un nombre
+de milestone distinto. [Testing Sprint 2](Testing-Sprint-2#aclaraciones-docentes-pendientes)
+registra la inconsistencia para confirmar con la cátedra, sin asumir una prórroga.
+
 El cierre está pendiente de integración y validación final.
 No se declaran aprobadas pruebas sin ejecutar ni se sustituyen actas de
 ceremonias por resúmenes técnicos.
 
-Ver [Testing](Testing) y [Documentación y entrega](Documentación-y-entrega).
+Ver [consigna de entrega](https://docs.google.com/document/d/12Zcq7IckMen_Gnz_A1XAZzsOe7gxziNKL1pWvUBdCUQ/edit)
+y [checklist documental](Documentación-y-entrega).

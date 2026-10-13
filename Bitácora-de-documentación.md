@@ -1,13 +1,15 @@
 # Bitácora de Documentación de Trabajo — Sprint 1: NutriApp
 
+[Sprint 1](Sprint-1) · [Bitácora Sprint 2](Bitácora-de-Sprint-2)
+
 **Proyecto:** NutriApp
 **Sprint:** 1
 **Duración:** 2 semanas (del 04/09 al 20/09)
 **Objetivo del Sprint:** Validar el flujo de registro de usuario y la interfaz de inicio de sesión.
 
 Este registro corresponde al Sprint 1. No certifica el cierre del Sprint 2.
-La revisión de coherencia de las actas históricas y la incorporación de los
-registros reales del Sprint 2 permanecen pendientes.
+La revisión de coherencia de las actas históricas permanece pendiente.
+Los registros del Sprint 2 se consultan en su página independiente.
 
 ---
 
@@ -213,9 +215,9 @@ Ver documento de referencia: [Paleta de colores y tipografía](https://docs.goog
 
 ## Documentación del Sprint 2
 
-PENDIENTE incorporar los registros reales de Planning, Daily, Review,
-Retrospective y estimaciones del equipo, con fechas, participantes, acuerdos
-y referencias a las historias correspondientes.
+El Sprint 2 tiene su [bitácora independiente](Bitácora-de-Sprint-2). Allí se
+conservan los registros del equipo y se identifican los pendientes de
+consolidación de Planning, Daily, Review, Retrospective y estimaciones.
 
 El detalle de resultados y capturas se mantiene en la planilla de Testing.
 Esta bitácora documenta la gestión del proyecto y los acuerdos del equipo.

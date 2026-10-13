@@ -36,12 +36,26 @@ El ecosistema incorpora también un cliente web Angular.
 La API utiliza Token Authentication de Django REST Framework.
 Los permisos se comprueban en el servidor, además de reflejarse en la interfaz.
 
-## Documentación
+## Documentación por sprint
 
-- [Sprint 2: alcance y criterios de entrega](Sprint-2-‐Conexión-Backend,-CRUDs-y-Calidad)
-- [Testing: estrategia y registros](Testing)
-- [Documentación y entrega: enlaces y pendientes](Documentación-y-entrega)
-- [Bitácora del proyecto](Bitácora-de-documentación)
+| Sección | Sprint 1 · Evidencia 2 | Sprint 2 · Evidencia 3 |
+|---|---|---|
+| Objetivo y documentos | [Sprint 1](Sprint-1) | [Sprint 2](Sprint-2-‐Conexión-Backend,-CRUDs-y-Calidad) |
+| Testing | [Plan inicial, casos y evidencias](Testing-Sprint-1) | [Automatización, casos y reportes](Testing-Sprint-2) |
+| Ciberseguridad | [Plan y diagnóstico inicial](Ciberseguridad-Sprint-1) | [Controles, pruebas y evidencias](Ciberseguridad-Sprint-2) |
+| Ceremonias Scrum | [Bitácora Sprint 1](Bitácora-de-documentación) | [Bitácora Sprint 2](Bitácora-de-Sprint-2) |
+| Entregables | [Antecedentes del Sprint 1](Sprint-1#entregables-y-antecedentes) | [Entrega, APK y videos](Documentación-y-entrega) |
+
+El menú lateral mantiene esta misma separación. **PENDIENTE** identifica
+documentación por completar o evidencias aún no vinculadas, no un resultado aprobado.
+
+## Documentación general
+
+- [IEEE 830, identidad visual y consigna](Documentación-general).
+- [API y endpoints](Documentación-de-API-y-Endpoints-Principales).
+- [Índice de Testing por sprint](Testing).
+- [Índice de Ciberseguridad por sprint](Ciberseguridad).
+- [Checklist de entrega](Documentación-y-entrega).
 
 ## Repositorios
 
@@ -53,4 +67,4 @@ Los permisos se comprueban en el servidor, además de reflejarse en la interfaz.
 Ariel Fernandez, Fernando Andreoli, Johana Vanessa Acosta,
 Ma. Catalina Rodas, Tomás Nieto y Pablo Romero.
 
-Última actualización documental: 12/10/2026.
+Última organización documental: 13/10/2026.

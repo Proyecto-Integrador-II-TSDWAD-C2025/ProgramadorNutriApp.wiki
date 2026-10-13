@@ -1,32 +1,42 @@
 # Documentación y entrega
 
-Índice de documentación general de NutriApp. Los documentos históricos son
-antecedentes; los entregables del Sprint 2 deben reflejar la versión final.
-PENDIENTE identifica lo que falta completar, revisar o publicar.
+[Inicio](Home) · [Documentación general](Documentación-general)
 
-## Documentación del proyecto
+Checklist de cierre del **Sprint 2 · Evidencia 3**. Los documentos históricos
+del [Sprint 1](Sprint-1) tienen su propio apartado y no se usan como evidencia
+automática de la versión final. PENDIENTE identifica documentación por
+completar, revisar o vincular; no certifica ausencia o presencia de código.
+
+## Sprint 1 · Antecedentes
+
+Consultar [documentos y entregables del Sprint 1](Sprint-1),
+[Testing Sprint 1](Testing-Sprint-1) y [Ciberseguridad Sprint 1](Ciberseguridad-Sprint-1).
+
+## Sprint 2 · Documentación del proyecto
 
 | Documento | Referencia disponible | Pendiente para el cierre |
 |---|---|---|
 | Presentación, arquitectura e instalación | [README](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp) y [Home](Home) | Actualizar si cambia la versión o el entorno |
-| Especificación IEEE 830 | Enlace definitivo no registrado | PENDIENTE revisión, trazabilidad y publicación final |
+| Especificación IEEE 830 | [Documento del equipo](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit) | PENDIENTE revisión final, anexos y trazabilidad del Sprint 2 |
 | Identidad visual | [Documento registrado](https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing) | PENDIENTE verificar acceso y correspondencia con la versión final |
-| Plan de ciberseguridad | [Antecedente registrado](https://docs.google.com/document/d/1G9ADx2zFCfAqvY7ie4OxKDWtXbEQtu4D/edit) | PENDIENTE actualización al Sprint 2 y revisión de controles y riesgos |
-| Plan de pruebas final | [Estrategia general](Testing) | PENDIENTE enlace al documento final |
+| Ciberseguridad del incremento | [Sección Sprint 2](Ciberseguridad-Sprint-2) | PENDIENTE políticas, responsables, frecuencias, controles, pruebas y evidencias finales |
+| Plan de pruebas final | [Testing Sprint 2](Testing-Sprint-2) | PENDIENTE enlace al documento final |
 | Casos y evidencias | [Planilla editable del Sprint 2](https://docs.google.com/spreadsheets/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/edit) | PENDIENTE completar resultados y capturas |
-| Accesibilidad | Alcance incluido en Testing | PENDIENTE informe y evidencias de revisión manual |
-| Appium | Suite incluida en el repositorio | PENDIENTE informe de ejecución end-to-end |
-| Actas y bitácora del Sprint 2 | [Bitácora](Bitácora-de-documentación) | PENDIENTE registros reales de Planning, Daily, Review y Retrospective; revisar coherencia histórica |
+| Reportes de Testing | HTML de Gradle y casos con capturas | PENDIENTE publicar y vincular ejecuciones verificables |
+| Accesibilidad | [Apartado Sprint 2](Accesibilidad-Sprint-2) | PENDIENTE reportes e Issues del mínimo; auditoría ampliada por separado |
+| Appium · ampliación | [Apartado de Appium](Appium-Sprint-2) | PENDIENTE vincular ejecución verificable; no bloquea el mínimo de la aclaración docente |
+| Actas y bitácora del Sprint 2 | [Bitácora Sprint 2](Bitácora-de-Sprint-2) | Registros disponibles; PENDIENTE consolidar las cuatro ceremonias y sus respaldos |
 | Trazabilidad | Requisitos, historias, cambios y casos | PENDIENTE consolidar vínculos sobre la versión final |
 | Guía de despliegue y configuración | Backend y cliente Android | PENDIENTE instrucciones del entorno aprobado, sin secretos |
 
-## Distribución y presentación
+## Sprint 2 · Distribución y presentación
 
 | Entregable | Estado |
 |---|---|
 | Backend HTTPS aprobado | PENDIENTE validación final y documentación del despliegue |
 | APK firmado y descargable | PENDIENTE generar, validar y publicar enlace |
 | Video grupal final de hasta 3 minutos | PENDIENTE producir y publicar enlace |
+| Video explicativo de ciberseguridad | PENDIENTE publicar demostración de autenticación, recurso protegido y permisos; si se integra al video grupal, verificar que cubra ambos requisitos |
 | Versión aprobada en main | PENDIENTE integración del cierre |
 | Enlaces y permisos de lectura | PENDIENTE revisión final |
 
@@ -45,4 +55,4 @@ son antecedentes; no reemplazan el video ni las evidencias finales.
 - [ ] No se publican contraseñas, tokens, claves de firma ni datos personales.
 - [ ] Se enlazan APK firmado, backend aprobado y video final.
 
-Última actualización documental: 12/10/2026.
+Última organización documental: 13/10/2026.

@@ -1,5 +1,21 @@
 # Testing - NutriApp
 
+[Inicio](Home) · [Ciberseguridad](Ciberseguridad)
+
+Punto de entrada único a la documentación de calidad, organizado por sprint.
+
+## Sprint 1 · Plan inicial y casos manuales
+
+Consultar [Testing Sprint 1](Testing-Sprint-1): plan de pruebas inicial,
+planilla histórica, capturas y referencias a bugs del primer incremento.
+
+## Sprint 2 · Automatización y validación del incremento
+
+Consultar [Testing Sprint 2](Testing-Sprint-2): mínimos de la aclaración
+docente, estrategia ampliada, planilla actualizada, reportes y trazabilidad.
+Accesos específicos: [Accesibilidad](Accesibilidad-Sprint-2) y
+[Appium como ampliación](Appium-Sprint-2).
+
 ## Objetivo y alcance
 
 Comprobar que los recorridos cumplen los requisitos, manejan los errores
@@ -29,19 +45,44 @@ o grabación. No incluir credenciales, tokens ni datos personales reales.
 Estados: PASS, FAIL o PENDIENTE. Conservar fallos y bloqueos; un caso sin
 ejecución no se considera aprobado.
 
-## Documentos de referencia
+## Cómo ejecutar los tests
 
-| Registro | Enlace | Estado documental |
-|---|---|---|
-| Plan de pruebas del Sprint 1 | [Documento](https://drive.google.com/file/d/1Qos0cnZk1Lb0NkQ_ibW_BIWF8i_u8Hds/view?usp=sharing) | Antecedente histórico |
-| Casos del Sprint 1 | [Planilla](https://docs.google.com/spreadsheets/d/1AW6dkT5VOpjQKgdY5jqfWcHJELs9N05n/edit?usp=sharing) | Antecedente histórico |
-| Casos del Sprint 2 | [Planilla editable](https://docs.google.com/spreadsheets/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/edit) | PENDIENTE completar resultados y capturas de cierre |
-| Plan de pruebas final del Sprint 2 | Sin enlace definitivo | PENDIENTE publicación |
-| Informe de accesibilidad | Sin enlace definitivo | PENDIENTE ejecución y documentación de cierre |
-| Informe de Appium | Sin enlace definitivo | PENDIENTE ejecución y documentación de cierre |
+Requisitos del proyecto: JDK 17, SDK Android 33 y emulador o dispositivo
+API 24 o superior. Abrir el proyecto, sincronizar Gradle y configurar
+`local.properties` con `sdk.dir` apuntando al SDK local, sin credenciales.
 
-Verificar permisos de lectura antes de entregar. Los antecedentes del
-Sprint 1 no aprueban automáticamente el Sprint 2.
+Desde la raíz del repositorio, en PowerShell:
+
+```powershell
+.\gradlew.bat testDebugUnitTest
+.\gradlew.bat connectedDebugAndroidTest
+```
+
+El primer comando ejecuta pruebas locales. El segundo necesita un dispositivo
+conectado y puede instalar componentes de prueba o limpiar datos: usar un
+dispositivo y cuentas de pruebas, no una sesión personal que se deba conservar.
+
+Reportes generados por Gradle: `app/build/reports/tests/` y
+`app/build/reports/androidTests/`. Publicar el reporte de la ejecución real,
+identificando versión, fecha y entorno; no declarar PASS si no se ejecutó.
+
+Postman/Newman forma parte de la estrategia ampliada. Cuando la colección
+v2.1 y el entorno estén publicados, su ejecución tendrá esta forma:
+
+```powershell
+newman run RUTA_COLECCION.json -e RUTA_ENTORNO.json
+```
+
+Las rutas son marcadores, no archivos ya disponibles. **PENDIENTE** vincular
+colección, entorno sin secretos y reportes. Appium tiene preparación propia
+en [su apartado](Appium-Sprint-2).
+
+## Documentación por completar
+
+Los documentos y estados se mantienen en cada sprint para evitar duplicados:
+[Sprint 1](Testing-Sprint-1) y [Sprint 2](Testing-Sprint-2). Verificar acceso
+docente a los reportes y al tablero. Los antecedentes del Sprint 1 no aprueban
+automáticamente el Sprint 2.
 
 ## Condiciones de ejecución y cierre
 
