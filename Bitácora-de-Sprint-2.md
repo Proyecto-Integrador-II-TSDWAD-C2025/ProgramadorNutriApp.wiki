@@ -1,9 +1,9 @@
 
 # Bitácora de Documentación de Trabajo
 
-## 🔄 3. Registro de Ceremonias Scrum
+## Registro de Ceremonias Scrum
 
-### 🎯 3.1. Sprint Planning
+### Sprint Planning
 
 **Fecha de inicio:** 28/09/2026
 
@@ -23,7 +23,7 @@ Definir la arquitectura de red con Retrofit, distribuir los módulos de autentic
 
 ---
 
-### 💬 3.2. Daily Scrum (Resumen de Seguimiento)
+### Daily Scrum (Resumen de Seguimiento)
 
 #### Semana 1: Del 28/09/2026 al 04/10/2026
 
@@ -61,7 +61,7 @@ Definir la arquitectura de red con Retrofit, distribuir los módulos de autentic
 
 ---
 
-### 🔍 3.3. Sprint Review
+### Sprint Review
 
 **Fecha:** 12/10/2026
 
@@ -87,7 +87,7 @@ Durante la revisión del Sprint se presentaron las siguientes funcionalidades:
 
 ---
 
-### 🔄 3.4. Sprint Retrospective (Idea Board)
+### Sprint Retrospective (Idea Board)
 
 **Tablero de retrospectiva:** [Ver IdeaBoardz de Nutriapp](https://ideaboardz.com/for/Nutriapp/5836314)
 
@@ -104,11 +104,11 @@ Durante la revisión del Sprint se presentaron las siguientes funcionalidades:
 
 ---
 
-## 🌐 4. Documentación de API y Endpoints Principales
+## Documentación de API y Endpoints Principales
 
 La aplicación utiliza una API REST desarrollada con Django para gestionar la comunicación entre el frontend y el backend.
 
-### 4.1. Autenticación
+### Autenticación
 
 | Método | Endpoint | Descripción |
 |--------|----------|-------------|
@@ -116,20 +116,20 @@ La aplicación utiliza una API REST desarrollada con Django para gestionar la co
 | `POST` | `/api/logout/` | Cierre de sesión. |
 | `GET` | `/api/me/` | Obtención de información del usuario autenticado. |
 
-### 4.2. Usuarios
+### Usuarios
 
 | Método | Endpoint | Descripción |
 |--------|----------|-------------|
 | `POST` | `/api/register/` | Registro de nuevos usuarios. |
 | `CRUD` | `/api/usuarios/` | Creación, consulta, actualización y eliminación de usuarios. |
 
-### 4.3. Planes
+### Planes
 
 | Método | Endpoint | Descripción |
 |--------|----------|-------------|
 | `CRUD` | `/api/planes/` | Creación, consulta, actualización y eliminación de planes. |
 
-### 4.4. Rutinas y Alimentación
+### Rutinas y Alimentación
 
 | Método | Endpoint | Descripción |
 |--------|----------|-------------|
@@ -138,7 +138,7 @@ La aplicación utiliza una API REST desarrollada con Django para gestionar la co
 | `GET` | `/api/mi-plan-alimenticio/` | Consulta del plan alimenticio asignado. |
 | `POST` | `/api/mi-plan-alimenticio/completar-comida/` | Registro de comidas completadas. |
 
-### 4.5. Seguridad de Red
+### Seguridad de Red
 
 Se establecieron los siguientes requisitos de seguridad para la comunicación entre la aplicación y el servidor:
 
@@ -149,29 +149,29 @@ Se establecieron los siguientes requisitos de seguridad para la comunicación en
 
 ---
 
-## 🧪 5. Testing y Automatización (Testing.md)
+## Testing y Automatización (Testing.md)
 
-### 📋 5.1. Estrategia de Pruebas
+### Estrategia de Pruebas
 
 Se validaron los siguientes escenarios para cada funcionalidad implementada:
 
-#### 5.1.1. Caso Feliz
+#### Caso Feliz
 
 - Verificación del comportamiento estándar de las funcionalidades utilizando datos válidos.
 - Comprobación de que las operaciones se completan correctamente.
 
-#### 5.1.2. Validación de Campos
+#### Validación de Campos
 
 - Verificación de campos obligatorios.
 - Comprobación de mensajes de error claros y asociados al componente correspondiente.
 
-#### 5.1.3. Errores de Red y Excepciones HTTP
+#### Errores de Red y Excepciones HTTP
 
 - Manejo del código HTTP `401 Unauthorized` (No autorizado).
 - Manejo del código HTTP `403 Forbidden` (Prohibido), incluyendo escenarios de acceso indebido a recursos (IDOR).
 - Gestión de caídas de conexión y errores de comunicación con el servidor.
 
-#### 5.1.4. Estados de Interfaz (UI)
+#### Estados de Interfaz (UI)
 
 Verificación visual de los siguientes estados en cada pantalla:
 
@@ -182,7 +182,7 @@ Verificación visual de los siguientes estados en cada pantalla:
 
 ---
 
-### 🤖 5.2. Automatización E2E con Appium (AUT-E2E-01)
+### Automatización E2E con Appium (AUT-E2E-01)
 
 **Alcance:**
 
@@ -199,9 +199,9 @@ Ejecución de un script automatizado sobre un entorno de pruebas para validar lo
 
 ---
 
-## 🔒 6. Seguridad y Accesibilidad
+## Seguridad y Accesibilidad
 
-### 6.1. Seguridad
+### Seguridad
 
 Se implementaron y verificaron los siguientes controles de seguridad:
 
@@ -211,7 +211,7 @@ Se implementaron y verificaron los siguientes controles de seguridad:
 - Configuración del entorno de producción con `DEBUG=False`.
 - Utilización de un certificado HTTPS válido para proteger las comunicaciones.
 
-### 6.2. Accesibilidad
+### Accesibilidad
 
 Se contemplaron los siguientes criterios de accesibilidad:
 
@@ -222,21 +222,21 @@ Se contemplaron los siguientes criterios de accesibilidad:
 
 ---
 
-## 📦 7. Release y Despliegue
+## Release y Despliegue
 
-### 7.1. Infraestructura
+### Infraestructura
 
 - Backend desplegado en un servidor.
 - Base de datos MySQL remota.
 - Comunicación entre la aplicación Android y el backend mediante API REST.
 
-### 7.2. Artefacto de Release
+### Artefacto de Release
 
 - Generación del **APK Release**.
 - Ejecución de pruebas funcionales sobre el artefacto generado.
 - Validación de la conexión con el entorno de producción.
 
-### 7.3. Control de Versiones
+### Control de Versiones
 
 Se estableció el siguiente flujo de integración y publicación:
 
@@ -246,7 +246,7 @@ Se estableció el siguiente flujo de integración y publicación:
 4. Creación del correspondiente **Tag** de versión.
 5. Publicación del **GitHub Release**.
 
-### 7.4. Entregables de la Versión
+### Entregables de la Versión
 
 La publicación del GitHub Release debe incluir:
 
