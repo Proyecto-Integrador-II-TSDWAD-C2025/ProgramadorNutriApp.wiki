@@ -31,7 +31,7 @@ dependencias de testing y animaciones desactivadas durante los tests.
 | Registro | Acceso | Estado documental |
 |---|---|---|
 | Planilla de casos y capturas | [Planilla editable oficial del Sprint 2](https://docs.google.com/spreadsheets/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/edit) | PENDIENTE completar resultados y evidencias |
-| Plan de pruebas actualizado | Esta estrategia y plan inicial del Sprint 1 | PENDIENTE publicar el documento final del Sprint 2 |
+| Plan de pruebas actualizado | [Esta estrategia y plan inicial del Sprint 1](https://drive.google.com/file/d/12Uc5AMsmBTP0BMrfM7q7eqs_0NcX2e3D/view?usp=sharing) | COMPLETO |
 | Matriz de trazabilidad | Puede formar parte de la planilla, claramente identificada | PENDIENTE registrar ubicación definitiva |
 | Accesibilidad | [Revisión del Sprint 2](Accesibilidad-Sprint-2) | PENDIENTE evidencias e informe de cierre |
 | Seguridad | [Ciberseguridad Sprint 2](Ciberseguridad-Sprint-2) y hoja de seguridad de la planilla | PENDIENTE casos y capturas finales |
