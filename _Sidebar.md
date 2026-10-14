@@ -3,6 +3,7 @@
 - [Inicio](Home)
 - [Documentación general e IEEE 830](Documentación-general)
 - [API y endpoints](Documentación-de-API-y-Endpoints-Principales)
+- [Despliegue y configuración](Despliegue-y-configuración)
 
 ### Sprint 1 · Evidencia 2
 

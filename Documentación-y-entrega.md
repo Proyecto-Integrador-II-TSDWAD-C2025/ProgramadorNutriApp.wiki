@@ -19,15 +19,15 @@ Consultar [documentos y entregables del Sprint 1](Sprint-1),
 | Presentación, arquitectura e instalación | [README](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp) y [Home](Home) | Actualizar si cambia la versión o el entorno |
 | Especificación IEEE 830 | [Documento del equipo](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit) | PENDIENTE revisión final, anexos y trazabilidad del Sprint 2 |
 | Identidad visual | [Documento registrado](https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing) | PENDIENTE verificar acceso y correspondencia con la versión final |
-| Ciberseguridad del incremento | [Sección Sprint 2](Ciberseguridad-Sprint-2) | PENDIENTE políticas, responsables, frecuencias, controles, pruebas y evidencias finales |
-| Plan de pruebas final | [Testing Sprint 2](Testing-Sprint-2) | PENDIENTE enlace al documento final |
+| Ciberseguridad del incremento | [Plan, políticas y controles Sprint 2](Ciberseguridad-Sprint-2) | Publicados; PENDIENTE cierre de verificaciones, logs y evidencias finales |
+| Plan de pruebas Sprint 2 | [PDF publicado por Ariel](https://drive.google.com/file/d/12Uc5AMsmBTP0BMrfM7q7eqs_0NcX2e3D/view) | Documento disponible; revisión de consistencia reservada para una etapa posterior |
 | Casos y evidencias | [Planilla editable del Sprint 2](https://docs.google.com/spreadsheets/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/edit) | PENDIENTE completar resultados y capturas |
 | Reportes de Testing | HTML de Gradle y casos con capturas | PENDIENTE publicar y vincular ejecuciones verificables |
 | Accesibilidad | [Apartado Sprint 2](Accesibilidad-Sprint-2) | PENDIENTE reportes e Issues del mínimo; auditoría ampliada por separado |
 | Appium · ampliación | [Apartado de Appium](Appium-Sprint-2) | PENDIENTE vincular ejecución verificable; no bloquea el mínimo de la aclaración docente |
 | Actas y bitácora del Sprint 2 | [Bitácora Sprint 2](Bitácora-de-Sprint-2) | Registros disponibles; PENDIENTE consolidar las cuatro ceremonias y sus respaldos |
 | Trazabilidad | Requisitos, historias, cambios y casos | PENDIENTE consolidar vínculos sobre la versión final |
-| Guía de despliegue y configuración | Backend y cliente Android | PENDIENTE instrucciones del entorno aprobado, sin secretos |
+| Guía de despliegue y configuración | [Backend, HTTPS y APK](Despliegue-y-configuración) | Publicada; PENDIENTE registrar versión y validación de la distribución final |
 
 ## Sprint 2 · Distribución y presentación
 
@@ -37,7 +37,7 @@ Consultar [documentos y entregables del Sprint 1](Sprint-1),
 | APK firmado y descargable | PENDIENTE generar, validar y publicar enlace |
 | Video grupal final de hasta 3 minutos | PENDIENTE producir y publicar enlace |
 | Video explicativo de ciberseguridad | PENDIENTE publicar demostración de autenticación, recurso protegido y permisos; si se integra al video grupal, verificar que cubra ambos requisitos |
-| Versión aprobada en main | PENDIENTE integración del cierre |
+| Versión aprobada en main | ETAPA FINAL: integrar después del cierre documental y la validación |
 | Enlaces y permisos de lectura | PENDIENTE revisión final |
 
 El [video de navegación del Sprint 1](https://drive.google.com/file/d/1sPxGSkXx3gr8MmMe8ypwPvnBfQfO5mfR/view)
@@ -55,4 +55,12 @@ son antecedentes; no reemplazan el video ni las evidencias finales.
 - [ ] No se publican contraseñas, tokens, claves de firma ni datos personales.
 - [ ] Se enlazan APK firmado, backend aprobado y video final.
 
-Última organización documental: 13/10/2026.
+## Orden de cierre
+
+Primero se completa la documentación y se vinculan las evidencias disponibles. La
+aplicación se toma desde `develop`; login, sesión, logout y registro están integrados.
+Los resultados sin ejecutar no se convierten en PASS al actualizar documentos.
+El plan de pruebas de Ariel se conserva sin modificaciones en esta etapa.
+Al terminar se revisan integración a `main`, APK, release y videos.
+
+Última organización documental: 14/10/2026.

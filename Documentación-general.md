@@ -11,6 +11,7 @@ evidencias y actas se consultan dentro del sprint correspondiente.
 | Especificación de requisitos e historias | [IEEE830 NutriApp - Equipo TeraCode](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit) | Disponible; PENDIENTE revisión final, anexos y trazabilidad del Sprint 2 |
 | Identidad visual | [Paleta de colores y tipografía](https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing) | Documento de referencia |
 | Contrato técnico | [API y endpoints](Documentación-de-API-y-Endpoints-Principales) | Referencia de integración |
+| Despliegue y distribución | [Configuración de backend, HTTPS y APK](Despliegue-y-configuración) | Guía disponible; publicación de la versión final pendiente |
 | Consigna docente | [Proyecto ABP 2026](https://docs.google.com/document/d/12Zcq7IckMen_Gnz_A1XAZzsOe7gxziNKL1pWvUBdCUQ/edit) | Fuente de requisitos de entrega |
 | Aclaración de Testing | [Mínimos de automatización Android](https://drive.google.com/file/d/1s_Ti6T8IslzsWDfYZKCRaS1kbWoLxqpE/view?usp=sharing) | Ver distinción de mínimos y ampliaciones en [Testing Sprint 2](Testing-Sprint-2) |
 
@@ -34,4 +35,4 @@ No publicar contraseñas, tokens, secretos ni datos personales de usuarios.
 Los docentes deben poder abrir los recursos; IEEE 830 debe permitir al menos
 comentarios, según la consigna. Esta reorganización no cambia permisos.
 
-Última organización: 13/10/2026.
+Última organización: 14/10/2026.

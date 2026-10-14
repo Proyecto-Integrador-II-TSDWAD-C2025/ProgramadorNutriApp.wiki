@@ -22,9 +22,10 @@ Aplicaciones Digitales.
 Registro y acceso, panel principal, perfil, gestión de usuarios y planes,
 alimentación, rutinas, registro de actividades completadas, contacto y multimedia.
 
-El cierre de la integración y la validación final están pendientes.
-Esta descripción presenta el alcance; no certifica la aprobación de
-todos los recorridos del producto.
+La aplicación funcional se integra en `develop`, con login, sesión, logout y
+registro incorporados. La documentación distingue las funciones implementadas
+de las pruebas y evidencias pendientes; esta descripción no certifica la
+aprobación de todos los recorridos del producto.
 
 ## Arquitectura
 
@@ -53,6 +54,7 @@ documentación por completar o evidencias aún no vinculadas, no un resultado ap
 
 - [IEEE 830, identidad visual y consigna](Documentación-general).
 - [API y endpoints](Documentación-de-API-y-Endpoints-Principales).
+- [Despliegue y configuración](Despliegue-y-configuración).
 - [Índice de Testing por sprint](Testing).
 - [Índice de Ciberseguridad por sprint](Ciberseguridad).
 - [Checklist de entrega](Documentación-y-entrega).
@@ -67,4 +69,4 @@ documentación por completar o evidencias aún no vinculadas, no un resultado ap
 Ariel Fernandez, Fernando Andreoli, Johana Vanessa Acosta,
 Ma. Catalina Rodas, Tomás Nieto y Pablo Romero.
 
-Última organización documental: 13/10/2026.
+Última organización documental: 14/10/2026.
