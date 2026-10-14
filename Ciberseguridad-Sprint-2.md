@@ -9,7 +9,7 @@ la Actividad N°3; completar pendientes y demostrar con evidencia real cómo
 protegen la integración Android/API. No rehacer el diagnóstico desde cero.
 
 - [Consigna de entrega](https://docs.google.com/document/d/12Zcq7IckMen_Gnz_A1XAZzsOe7gxziNKL1pWvUBdCUQ/edit).
-- [Documento de trabajo del equipo: Sprint 2 WIKI](https://docs.google.com/document/d/12oILFmKdcksfxa5CtFf4ONQf-1IEPANeMz88C94AGsU/edit). Contiene material de seguridad y campos aún por completar; no se presenta como informe final.
+- [Documento de trabajo del equipo: https://docs.google.com/document/d/1Gc7s8cz_l_UHSRkxqGd4U9vlCtcKGIcOsVRnmwMxa7Y/edit?usp=sharing)
 
 ## Documentación requerida
 
