@@ -26,7 +26,7 @@ corresponde a la etapa final de entrega.
 | Rol | Rol de usuario en el registro público y autorización en Django |
 | Perfil e historial de peso | Consulta y modificación limitadas al propietario según el endpoint |
 | Rutina, plan asignado y actividades completadas | Comprobación de la cuenta y de la pertenencia de la asignación |
-| Token de sesión | HTTPS, cabecera `Authorization: Token <token>` y cifrado local con Android Keystore |
+| Token de sesión | HTTPS, cabecera `Authorization: Token <token>`, cifrado local con Android Keystore y vencimiento en el backend a los 25 minutos |
 
 La confidencialidad depende de autenticación, permisos y aislamiento entre cuentas:
 `IsAuthenticated` por sí solo no garantiza ese aislamiento. La integridad se apoya en
@@ -54,17 +54,36 @@ El mecanismo implementado es **Token Authentication de Django REST Framework**, 
 Se utiliza para integrar un cliente propio con DRF: el servidor valida el token y permite
 revocarlo al cerrar sesión. Su simplicidad requiere documentar estas limitaciones.
 
-1. `POST /api/register/` crea una cuenta con rol de usuario y devuelve token y usuario.
+1. `POST /api/register/` crea una cuenta con rol de usuario y devuelve token, usuario y `expires_at`.
    El flujo móvil vuelve a Login para iniciar sesión.
-2. `POST /api/login/` devuelve token y usuario tras validar las credenciales.
+2. `POST /api/login/` devuelve token, usuario y `expires_at` tras validar las credenciales.
 3. Android guarda el token cifrado y lo incorpora a las solicitudes protegidas.
 4. `GET /api/me/` obtiene identidad y rol; un `401` invalida la sesión local.
 5. `POST /api/logout/` elimina el token en el servidor. Android limpia su estado local
    y vuelve a Login sin permitir regresar a pantallas protegidas con Atrás.
 
-El token DRF no tiene caducidad automática por defecto. Cifrarlo en el dispositivo no
-añade vencimiento remoto. Si falla la comunicación durante el logout, borrar la sesión
-local no demuestra revocación remota: ese escenario requiere verificación y documentación.
+El backend incorpora una autenticación personalizada con **vencimiento absoluto a los
+25 minutos desde la emisión**, configurable mediante `AUTH_TOKEN_TTL_MINUTES`.
+La actividad no renueva ese plazo. Un login con token vigente lo reutiliza sin extenderlo;
+si ya venció, el login emite uno nuevo. Android detecta el vencimiento al realizar la
+siguiente solicitud protegida y recibir `401`; no se agregó un temporizador visual.
+Los tokens previos con más de 25 minutos también requieren volver a iniciar sesión.
+Login y registro ignoran el token antiguo que pueda acompañar la solicitud, pero siguen
+validando credenciales y datos de registro. El cambio está integrado en
+[PR backend #43](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/Programador-Web-TSDWAD-C2025/pull/43).
+
+DRF mantiene un token por cuenta: la cuenta compartida de pruebas comparte vencimiento
+y cerrar sesión en un dispositivo revoca el acceso de todos. La cuenta se crea mediante
+el comando interactivo `crear_admin_pruebas`, ingresando la contraseña privadamente;
+tiene rol `administrador` de la aplicación, sin acceso de staff/superusuario a Django.
+No publicar la contraseña ni utilizar datos personales reales; deshabilitar la cuenta
+al terminar las pruebas. Esta documentación no acredita que la cuenta ya esté creada.
+
+El vencimiento se verificó con pruebas automáticas y reloj simulado, sin esperar 25 minutos
+en Railway ni acceder a su base durante las pruebas. **PENDIENTE adjuntar la captura del
+flujo real en Android**. El plazo de tokens no modifica las sesiones por cookies de Django.
+Si falla la comunicación durante el logout, borrar la sesión local no demuestra revocación
+remota: ese escenario requiere verificación y documentación.
 HTTPS cifra el transporte; el token no es un JWT ni una contraseña cifrada enviada en
 cada solicitud.
 
@@ -77,7 +96,7 @@ cada solicitud.
 | Gestión de usuarios | Listado, alta y eliminación reservados al administrador; consulta/edición propia o de administrador | Rechazo de acciones y recursos no autorizados |
 | Catálogo de planes | Usuario autenticado consulta planes activos; administrador y nutricionista gestionan el catálogo | Escritura denegada al usuario común |
 | Plan y rutina asignados | Se obtienen según la cuenta; completar exige pertenencia a la asignación | No completar comidas ni ejercicios ajenos |
-| Sesión | Token en cada recurso protegido y revocación con logout | Rechazo de credenciales ausentes, inválidas o revocadas |
+| Sesión | Token en cada recurso protegido, expiración a los 25 minutos y revocación con logout | Rechazo de credenciales ausentes, inválidas, vencidas o revocadas |
 
 Los planes del catálogo son recursos compartidos: leer un plan activo no demuestra IDOR.
 La prueba de aislamiento debe usar un recurso privado o una asignación de otra cuenta.
