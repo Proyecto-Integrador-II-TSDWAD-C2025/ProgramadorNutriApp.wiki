@@ -22,7 +22,7 @@ Consultar [documentos y entregables del Sprint 1](Sprint-1),
 | Ciberseguridad del incremento | [Plan, políticas y controles Sprint 2](Ciberseguridad-Sprint-2) | Publicados; PENDIENTE cierre de verificaciones, logs y evidencias finales |
 | Plan de pruebas Sprint 2 | [PDF publicado por Ariel](https://drive.google.com/file/d/12Uc5AMsmBTP0BMrfM7q7eqs_0NcX2e3D/view) | Documento disponible; revisión de consistencia reservada para una etapa posterior |
 | Casos y evidencias | [Planilla editable del Sprint 2](https://docs.google.com/spreadsheets/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/edit) | PENDIENTE completar resultados y capturas |
-| Reportes de Testing | HTML de Gradle y casos con capturas | PENDIENTE publicar y vincular ejecuciones verificables |
+| Reportes de Testing | [Reporte HTML, XML y capturas del 14/10/2026](Reportes-de-Testing-Sprint-2) | PUBLICADO: 45 tests locales/de red aprobados; PENDIENTE UI, accesibilidad y trazabilidad final |
 | Accesibilidad | [Apartado Sprint 2](Accesibilidad-Sprint-2) | PENDIENTE reportes e Issues del mínimo; auditoría ampliada por separado |
 | Appium · ampliación | [Apartado de Appium](Appium-Sprint-2) | PENDIENTE vincular ejecución verificable; no bloquea el mínimo de la aclaración docente |
 | Actas y bitácora del Sprint 2 | [Bitácora Sprint 2](Bitácora-de-Sprint-2) | Registros disponibles; PENDIENTE consolidar las cuatro ceremonias y sus respaldos |

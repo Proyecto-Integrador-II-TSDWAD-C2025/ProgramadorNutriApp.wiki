@@ -22,7 +22,9 @@ aprobadas por el solo hecho de tener archivos en el repositorio.
 | Gestión y trazabilidad | Issues por código, planilla con Capa e ID del test y aportes de todos los integrantes | Casos → tests → historia → Issue / PR |
 
 Estos números son requisitos, **no cantidades ejecutadas o aprobadas**.
-La verificación del cumplimiento y los reportes finales permanecen pendientes.
+La [ejecución publicada del 14/10/2026](Reportes-de-Testing-Sprint-2) registra 45 tests
+locales/de red aprobados. Incluye los métodos del mínimo local y de red; la
+trazabilidad final, la ejecución de UI y la accesibilidad permanecen pendientes.
 La preparación incluye URL de Retrofit inyectable, repositorios sustituibles,
 dependencias de testing y animaciones desactivadas durante los tests.
 
@@ -36,7 +38,7 @@ dependencias de testing y animaciones desactivadas durante los tests.
 | Accesibilidad | [Revisión del Sprint 2](Accesibilidad-Sprint-2) | PENDIENTE evidencias e informe de cierre |
 | Seguridad | [Ciberseguridad Sprint 2](Ciberseguridad-Sprint-2) y hoja de seguridad de la planilla | PENDIENTE casos y capturas finales |
 | Bugs | [Issues del repositorio](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/issues) | PENDIENTE consolidar reporte y verificación |
-| Reportes de ejecución | HTML de Gradle y capturas identificadas por caso | PENDIENTE publicar enlaces accesibles |
+| Reportes de ejecución | [HTML descargable, XML y cuatro capturas reales](Reportes-de-Testing-Sprint-2) | PUBLICADO: 45 tests locales/de red aprobados el 14/10; PENDIENTE UI, accesibilidad y trazabilidad final |
 | Milestone y Kanban | [Milestones](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/milestones) | PENDIENTE enlace del tablero y revisión del milestone aplicable |
 
 Trazabilidad: **Historia → Caso → Test (Clase#método) → Último resultado → Bug**.
