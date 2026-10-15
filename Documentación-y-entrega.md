@@ -14,7 +14,7 @@ Consultar [documentos y entregables del Sprint 1](Sprint-1),
 
 ## Sprint 2 · Documentación del proyecto
 
-| Documento | Referencia disponible | Pendiente para el cierre |
+| Documento | Referencia disponible | Acciones|
 |---|---|---|
 | Presentación, arquitectura e instalación | [README](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp) y [Home](Home) | Actualizar si cambia la versión o el entorno |
 | Especificación IEEE 830 | [Documento del equipo](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit) | Actualizado |
