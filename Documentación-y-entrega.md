@@ -24,7 +24,7 @@ Consultar [documentos y entregables del Sprint 1](Sprint-1),
 | Casos y evidencias | [Planilla nativa editable del Sprint 2](https://docs.google.com/spreadsheets/d/1GdLyngvUkjq4eWV24LxXn83cLdkSiwc7i22htZQwHVQ/edit) | Perfil actualizado; PENDIENTE evidencias faltantes y resolver FAIL registrado |
 | Reportes de Testing | [Reporte HTML, XML y capturas del 14/10/2026](Reportes-de-Testing-Sprint-2) | PUBLICADO|
 | Accesibilidad | [Apartado Sprint 2](Accesibilidad-Sprint-2) | ACC-01 ejecutado en Perfil; PENDIENTE Scanner/Issues ACC-02; auditoría ampliada por separado |
-| Appium · ampliación | [Apartado de Appium](Appium-Sprint-2) | PENDIENTE vincular ejecución verificable; no bloquea el mínimo de la aclaración docente |
+| Appium · ampliación | [Apartado de Appium](Appium-Sprint-2) | Realizado |
 | Actas y bitácora del Sprint 2 | [Bitácora Sprint 2](Bitácora-de-Sprint-2) | Registros disponibles |
 | Trazabilidad | [Matriz, casos, historia e Issue](Trazabilidad-Sprint-2) | Perfil vinculado- Issues por código y versión final integrada |
 | Guía de despliegue y configuración | [Backend, HTTPS y APK](Despliegue-y-configuración) | Publicada|
