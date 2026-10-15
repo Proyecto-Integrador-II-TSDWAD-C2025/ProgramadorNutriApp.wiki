@@ -38,7 +38,7 @@ Consultar [documentos y entregables del Sprint 1](Sprint-1),
 | Video grupal final de hasta 3 minutos | (https://drive.google.com/file/d/1xJZGW9pKqp-nSJgtLEQZ-prxEHADd1dv/view?usp=drive_link)|
 | Video explicativo de ciberseguridad | demostración de autenticación, recurso protegido y permisos; si se integra al video grupal |
 | Versión aprobada en main | ETAPA FINAL: integrar después del cierre documental y la validación |
-| Enlaces y permisos de lectura | PENDIENTE revisión final |
+| Enlaces y permisos de lectura |Verificado y enviado para corrección |
 
 El [video de navegación del Sprint 1](https://drive.google.com/file/d/1sPxGSkXx3gr8MmMe8ypwPvnBfQfO5mfR/view)
 y el [anexo de capturas registrado](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit)
