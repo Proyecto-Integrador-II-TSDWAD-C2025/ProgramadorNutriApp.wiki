@@ -35,8 +35,17 @@ del milestone Sprint 2. Vincular estos Issues no los cierra automáticamente.
 
 Código probado: `d8e50c01cee3873e6bddd28ffce495bc87f60997`.
 Evidencias JVM: commit `5a62da5`; Android: commit `76cf03f`.
-Publicados en `feature/PabloRomero`; integración a `develop` por PR pendiente.
-No se modificó `main`.
+Publicados en `feature/PabloRomero` e integrados a `develop` mediante el
+[PR #73](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/73)
+el 14/10 a las 23:27 de Argentina. No se modificó `main`.
+
+Después de incorporar el PR #72 se repitieron **45 tests JVM y 9 tests Android**, todos
+PASS, sobre `1aaf993f056bb958a47d941977ae618048e07d3e`. La ejecución combinada,
+los reportes y la captura nueva están en
+[Reportes de Testing](Reportes-de-Testing-Sprint-2#integración-validada-en-develop--14102026).
+Commit integrado en `develop`: `aad7324cc1af19f104bcb7b825acd41599c812bd`.
+Los registros previos de la planilla conservan sus versiones históricas; no se
+reescribieron como si hubieran sido pruebas nuevas del APK de entrega.
 
 En `S2_Automatizados`, EV-MOV-JVM-20261014 y EV-PER-UI-20261014 contienen los
 reportes descargables y las capturas. Los resultados anteriores del 13/10 y los
@@ -69,9 +78,9 @@ utiliza ActivityScenarioRule y PerfilScreen, con AccessibilityChecks activado.
   (ACC-02), además de las revisiones ampliadas de TalkBack y Appium que correspondan.
 - Conservar el FAIL ya registrado en TC-MM-ACC-01 y el pendiente TC-MM-S2-05
   hasta que el responsable documente su resolución y reejecución.
-- Vincular la versión integrada y el PR final; luego actualizar la referencia del
-  APK de entrega. Un resultado de una versión anterior no valida automáticamente
-  una nueva versión.
+- La integración de Perfil ya tiene PR y versión verificados. PENDIENTE vincular
+  el APK de entrega y validar cambios posteriores. Un resultado de una versión
+  anterior no valida automáticamente una nueva versión.
 
 Se corrigió el rango del resumen de `S2_Plan`: antes contaba solo las filas 6–8;
 ahora incluye 6–22, sin cambiar ningún resultado del equipo.

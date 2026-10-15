@@ -2,6 +2,44 @@
 
 [Testing Sprint 2](Testing-Sprint-2) · [Checklist de entrega](Documentación-y-entrega)
 
+## Integración validada en develop · 14/10/2026
+
+El [PR #73](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/73)
+integró Perfil, tests y evidencias desde `feature/PabloRomero` a `develop` a las
+23:27 de Argentina. Commit de integración: `aad7324cc1af19f104bcb7b825acd41599c812bd`.
+`main` permanece sin modificar.
+
+Antes del merge se incorporó `develop` con el PR #72 de registro y CRUD de usuarios,
+sin conflictos ni modificaciones adicionales a esos archivos. Se probó el código
+combinado `1aaf993f056bb958a47d941977ae618048e07d3e`:
+
+- **45 tests JVM PASS**, 0 fallos, errores u omitidos; compilación de APK debug y
+  APK de tests aprobada. Reporte generado a las 23:16:17.
+- **9 tests de Perfil PASS** en Samsung SM-A217M, Android 12/API 31; reporte
+  generado a las 23:20:01, con AccessibilityChecks en el flujo crítico.
+- La captura se recuperó repitiendo directamente el flujo de guardado sobre los
+  mismos APK: **OK (1 test)**, a las 23:23. Esa repetición no se suma como un caso
+  nuevo a los nueve de la suite.
+
+[Descargar ambos reportes, XML, ficha y capturas](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/raw/db00205d99b4a2f945d6223eacc9d519c66040dd/evidencias/integracion-2026-10-14/reportes-y-capturas.zip).
+[Consultar la ficha de versión y límites](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/blob/db00205d99b4a2f945d6223eacc9d519c66040dd/evidencias/integracion-2026-10-14/ejecucion.json).
+Descomprimir y abrir `reporte-gradle/index.html` o `reporte-android/index.html`.
+
+![Reporte JVM de la versión combinada: 45 PASS](https://raw.githubusercontent.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/db00205d99b4a2f945d6223eacc9d519c66040dd/evidencias/integracion-2026-10-14/01-resumen-jvm.jpg)
+
+[Captura real de guardado de Perfil en Samsung](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/blob/db00205d99b4a2f945d6223eacc9d519c66040dd/evidencias/integracion-2026-10-14/TC-PER-UI-01-guardado.png).
+Los tests usan HTTP simulado/interceptado, sin modificar Railway/MySQL. No validan
+CRUD de usuarios, login/registro reales, token remoto, Appium, Scanner, TalkBack ni
+APK release. La visibilidad de Administrar usuarios sin condición de rol es un
+pendiente previo de `develop` y no se corrigió en este PR.
+
+El ejecutor legacy de Gradle retiró los APK y sus datos locales al finalizar. Se
+reinstalaron los mismos APK y se recuperó la captura mediante AndroidJUnitRunner
+directo, sin una nueva limpieza de datos. La app quedó instalada; puede requerir
+iniciar sesión nuevamente. No se alteró ninguna cuenta remota.
+
+Las siguientes secciones conservan las ejecuciones anteriores del día como historial.
+
 ## Pruebas locales y de red · 14/10/2026
 
 **45 tests aprobados, 0 fallos, 0 errores y 0 omitidos.** Incluye un test de ejemplo
@@ -21,7 +59,7 @@ no el reporte navegable. Las capturas complementan el reporte, no lo reemplazan.
 | Último develop incorporado | `5b96434a45bbdf47d7841923b1cdcda9371b87db` |
 | Entorno | Windows, JDK 17.0.6, Gradle 8.7; JVM y HTTP simulado sobre loopback |
 | Generación del reporte | 14/10/2026, 20:55:08 · America/Buenos_Aires |
-| Integración | Código y evidencias publicados en la rama de trabajo; la refactorización de Perfil aún no está integrada en develop |
+| Integración | Posteriormente validado con el PR #72 e integrado a develop mediante el PR #73; ver ejecución combinada al inicio |
 
 No se modificaron datos de Railway/MySQL, login, registro ni sesión durante esta ejecución.
 
@@ -111,7 +149,7 @@ compilan. Los avisos de APIs y funciones Gradle obsoletas siguen presentes.
 | AccessibilityChecks · ACC-01 | PASS limitado al flujo de Perfil ejecutado |
 | Scanner en 3 pantallas e Issues · ACC-02 | PENDIENTE capturas y hallazgos reales |
 | TalkBack, fuente ampliada y Appium | PENDIENTE evidencia real |
-| Regresión de Perfil antes de integrar a develop | 9 tests de pantalla PASS; integración por PR aún pendiente |
+| Regresión de Perfil antes de integrar a develop | 9 tests de pantalla PASS, repetidos tras el PR #72; integrado por PR #73 |
 | Login/registro reales, expiración remota y APK release | No validados por esta suite JVM |
 
 La ejecución JVM de las 20:55 no tenía Android disponible; posteriormente se
