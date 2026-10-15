@@ -19,10 +19,10 @@ Consultar [documentos y entregables del Sprint 1](Sprint-1),
 | Presentación, arquitectura e instalación | [README](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp) y [Home](Home) | Actualizar si cambia la versión o el entorno |
 | Especificación IEEE 830 | [Documento del equipo](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit) | Actualizado |
 | Identidad visual | [Documento registrado](https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing) |  
-| Ciberseguridad del incremento | [Plan, políticas y controles Sprint 2](Ciberseguridad-Sprint-2) | Publicados; PENDIENTE cierre de verificaciones, logs y evidencias finales |
+| Ciberseguridad del incremento | [Plan, políticas y controles Sprint 2](Ciberseguridad-Sprint-2) | Publicados |
 | Plan de pruebas Sprint 2 | [PDF publicado por Ariel](https://drive.google.com/file/d/12Uc5AMsmBTP0BMrfM7q7eqs_0NcX2e3D/view) | Documento disponible; revisión de consistencia reservada para una etapa posterior |
 | Casos y evidencias | [Planilla nativa editable del Sprint 2](https://docs.google.com/spreadsheets/d/1GdLyngvUkjq4eWV24LxXn83cLdkSiwc7i22htZQwHVQ/edit) | Perfil actualizado; PENDIENTE evidencias faltantes y resolver FAIL registrado |
-| Reportes de Testing | [Reporte HTML, XML y capturas del 14/10/2026](Reportes-de-Testing-Sprint-2) | PUBLICADO: 45 tests JVM y 9 Android PASS; no representa regresión completa |
+| Reportes de Testing | [Reporte HTML, XML y capturas del 14/10/2026](Reportes-de-Testing-Sprint-2) | PUBLICADO|
 | Accesibilidad | [Apartado Sprint 2](Accesibilidad-Sprint-2) | ACC-01 ejecutado en Perfil; PENDIENTE Scanner/Issues ACC-02; auditoría ampliada por separado |
 | Appium · ampliación | [Apartado de Appium](Appium-Sprint-2) | PENDIENTE vincular ejecución verificable; no bloquea el mínimo de la aclaración docente |
 | Actas y bitácora del Sprint 2 | [Bitácora Sprint 2](Bitácora-de-Sprint-2) | Registros disponibles |
