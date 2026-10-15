@@ -21,12 +21,12 @@ Consultar [documentos y entregables del Sprint 1](Sprint-1),
 | Identidad visual | [Documento registrado](https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing) | PENDIENTE verificar acceso y correspondencia con la versión final |
 | Ciberseguridad del incremento | [Plan, políticas y controles Sprint 2](Ciberseguridad-Sprint-2) | Publicados; PENDIENTE cierre de verificaciones, logs y evidencias finales |
 | Plan de pruebas Sprint 2 | [PDF publicado por Ariel](https://drive.google.com/file/d/12Uc5AMsmBTP0BMrfM7q7eqs_0NcX2e3D/view) | Documento disponible; revisión de consistencia reservada para una etapa posterior |
-| Casos y evidencias | [Planilla editable del Sprint 2](https://docs.google.com/spreadsheets/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/edit) | PENDIENTE completar resultados y capturas |
-| Reportes de Testing | [Reporte HTML, XML y capturas del 14/10/2026](Reportes-de-Testing-Sprint-2) | PUBLICADO: 45 tests locales/de red aprobados; PENDIENTE UI, accesibilidad y trazabilidad final |
-| Accesibilidad | [Apartado Sprint 2](Accesibilidad-Sprint-2) | PENDIENTE reportes e Issues del mínimo; auditoría ampliada por separado |
+| Casos y evidencias | [Planilla nativa editable del Sprint 2](https://docs.google.com/spreadsheets/d/1GdLyngvUkjq4eWV24LxXn83cLdkSiwc7i22htZQwHVQ/edit) | Perfil actualizado; PENDIENTE evidencias faltantes y resolver FAIL registrado |
+| Reportes de Testing | [Reporte HTML, XML y capturas del 14/10/2026](Reportes-de-Testing-Sprint-2) | PUBLICADO: 45 tests JVM y 9 Android PASS; no representa regresión completa |
+| Accesibilidad | [Apartado Sprint 2](Accesibilidad-Sprint-2) | ACC-01 ejecutado en Perfil; PENDIENTE Scanner/Issues ACC-02; auditoría ampliada por separado |
 | Appium · ampliación | [Apartado de Appium](Appium-Sprint-2) | PENDIENTE vincular ejecución verificable; no bloquea el mínimo de la aclaración docente |
 | Actas y bitácora del Sprint 2 | [Bitácora Sprint 2](Bitácora-de-Sprint-2) | Registros disponibles; PENDIENTE consolidar las cuatro ceremonias y sus respaldos |
-| Trazabilidad | Requisitos, historias, cambios y casos | PENDIENTE consolidar vínculos sobre la versión final |
+| Trazabilidad | [Matriz, casos, historia e Issue](Trazabilidad-Sprint-2) | Perfil vinculado; PENDIENTE cierre global, Issues por código y versión final integrada |
 | Guía de despliegue y configuración | [Backend, HTTPS y APK](Despliegue-y-configuración) | Publicada; PENDIENTE registrar versión y validación de la distribución final |
 
 ## Sprint 2 · Distribución y presentación

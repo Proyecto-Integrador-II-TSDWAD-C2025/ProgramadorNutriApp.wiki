@@ -17,6 +17,7 @@
 - [Objetivo y documentos](Sprint-2-‐Conexión-Backend,-CRUDs-y-Calidad)
 - [Testing del Sprint 2](Testing-Sprint-2)
 - [Reportes y capturas de Testing](Reportes-de-Testing-Sprint-2)
+- [Casos y trazabilidad](Trazabilidad-Sprint-2)
 - [Accesibilidad](Accesibilidad-Sprint-2)
 - [Appium · ampliación](Appium-Sprint-2)
 - [Ciberseguridad del Sprint 2](Ciberseguridad-Sprint-2)

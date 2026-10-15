@@ -23,8 +23,10 @@ aprobadas por el solo hecho de tener archivos en el repositorio.
 
 Estos números son requisitos, **no cantidades ejecutadas o aprobadas**.
 La [ejecución publicada del 14/10/2026](Reportes-de-Testing-Sprint-2) registra 45 tests
-locales/de red aprobados. Incluye los métodos del mínimo local y de red; la
-trazabilidad final, la ejecución de UI y la accesibilidad permanecen pendientes.
+locales/de red aprobados y, posteriormente, 9 tests de Perfil aprobados en Samsung.
+El flujo crítico y AccessibilityChecks se ejecutaron; la
+[trazabilidad de Perfil](Trazabilidad-Sprint-2) está vinculada. Scanner (ACC-02),
+los Issues por código y el cierre documental de los demás módulos siguen pendientes.
 La preparación incluye URL de Retrofit inyectable, repositorios sustituibles,
 dependencias de testing y animaciones desactivadas durante los tests.
 
@@ -32,17 +34,20 @@ dependencias de testing y animaciones desactivadas durante los tests.
 
 | Registro | Acceso | Estado documental |
 |---|---|---|
-| Planilla de casos y capturas | [Planilla editable oficial del Sprint 2](https://docs.google.com/spreadsheets/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/edit) | PENDIENTE completar resultados y evidencias |
+| Planilla de casos y capturas | [Planilla editable oficial del Sprint 2](https://docs.google.com/spreadsheets/d/1GdLyngvUkjq4eWV24LxXn83cLdkSiwc7i22htZQwHVQ/edit) | Perfil actualizado; conservar los pendientes y el FAIL del equipo |
 | Plan de pruebas actualizado | [Esta estrategia y plan inicial del Sprint 1](https://drive.google.com/file/d/12Uc5AMsmBTP0BMrfM7q7eqs_0NcX2e3D/view?usp=sharing) | COMPLETO |
-| Matriz de trazabilidad | Puede formar parte de la planilla, claramente identificada | PENDIENTE registrar ubicación definitiva |
+| Matriz de trazabilidad | [Ubicación, casos y límites](Trazabilidad-Sprint-2); S2_Perfil columnas Q–V | Perfil vinculado; PENDIENTE cierre global e Issues por código |
 | Accesibilidad | [Revisión del Sprint 2](Accesibilidad-Sprint-2) | PENDIENTE evidencias e informe de cierre |
 | Seguridad | [Ciberseguridad Sprint 2](Ciberseguridad-Sprint-2) y hoja de seguridad de la planilla | PENDIENTE casos y capturas finales |
 | Bugs | [Issues del repositorio](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/issues) | PENDIENTE consolidar reporte y verificación |
-| Reportes de ejecución | [HTML descargable, XML y cuatro capturas reales](Reportes-de-Testing-Sprint-2) | PUBLICADO: 45 tests locales/de red aprobados el 14/10; PENDIENTE UI, accesibilidad y trazabilidad final |
+| Reportes de ejecución | [HTML descargable, XML y capturas reales](Reportes-de-Testing-Sprint-2) | PUBLICADO: 45 tests JVM y 9 Android PASS; ACC-01 limitado a Perfil; ACC-02 pendiente |
 | Milestone y Kanban | [Milestones](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/milestones) | PENDIENTE enlace del tablero y revisión del milestone aplicable |
 
 Trazabilidad: **Historia → Caso → Test (Clase#método) → Último resultado → Bug**.
 Las capturas complementan, no sustituyen, los reportes HTML ni el código.
+El Excel original con macros se conserva sin modificar y se enlaza desde
+[Trazabilidad Sprint 2](Trazabilidad-Sprint-2). La copia nativa permite edición
+por vínculo y no contiene las macros.
 
 ## Estrategia ampliada
 

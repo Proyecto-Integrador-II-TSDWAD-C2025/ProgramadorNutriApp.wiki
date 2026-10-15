@@ -12,7 +12,7 @@ en el código no equivale a una prueba aprobada.
 - [Consigna de entrega](https://docs.google.com/document/d/12Zcq7IckMen_Gnz_A1XAZzsOe7gxziNKL1pWvUBdCUQ/edit).
 - [Cliente Android](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/tree/develop).
 - [Backend Django y cliente web](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/Programador-Web-TSDWAD-C2025/tree/develop).
-- [Planilla de casos, resultados y capturas](https://docs.google.com/spreadsheets/d/16tmCbjcoSpipI8RmOmbiR8WhEJBT160I/edit).
+- [Planilla de casos, resultados y capturas](https://docs.google.com/spreadsheets/d/1GdLyngvUkjq4eWV24LxXn83cLdkSiwc7i22htZQwHVQ/edit).
 
 La referencia técnica es `develop`. La publicación de la versión aprobada en `main`
 corresponde a la etapa final de entrega.
