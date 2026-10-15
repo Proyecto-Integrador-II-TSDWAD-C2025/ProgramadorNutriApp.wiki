@@ -72,6 +72,12 @@ Login y registro ignoran el token antiguo que pueda acompañar la solicitud, per
 validando credenciales y datos de registro. El cambio está integrado en
 [PR backend #43](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/Programador-Web-TSDWAD-C2025/pull/43).
 
+En Android, las pantallas protegidas aplican la misma regla. Por ejemplo,
+`MiPlanAlimenticioActivity` envía el token en cada solicitud y, ante un `401` al cargar
+el plan o al completar una comida, limpia la sesión local y vuelve a Login
+([PR #43](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/43),
+[PR #44](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pull/44)).
+
 DRF mantiene un token por cuenta: la cuenta compartida de pruebas comparte vencimiento
 y cerrar sesión en un dispositivo revoca el acceso de todos. La cuenta se crea mediante
 el comando interactivo `crear_admin_pruebas`, ingresando la contraseña privadamente;
@@ -95,8 +101,8 @@ cada solicitud.
 | Perfil e historial de peso | Cuenta autenticada y recursos propios | No consultar ni modificar datos privados ajenos |
 | Gestión de usuarios | Listado, alta y eliminación reservados al administrador; consulta/edición propia o de administrador | Rechazo de acciones y recursos no autorizados |
 | Catálogo de planes | Usuario autenticado consulta planes activos; administrador y nutricionista gestionan el catálogo | Escritura denegada al usuario común |
-| Plan y rutina asignados | Se obtienen según la cuenta; completar exige pertenencia a la asignación | No completar comidas ni ejercicios ajenos |
-| Sesión | Token en cada recurso protegido, expiración a los 25 minutos y revocación con logout | Rechazo de credenciales ausentes, inválidas, vencidas o revocadas |
+| Plan y rutina asignados | Se obtienen según la cuenta; completar exige pertenencia a la asignación | No completar comidas ni ejercicios ajenos (comidas: TC-PLAN-SEC-03, PASS) |
+| Sesión | Token en cada recurso protegido, expiración a los 25 minutos y revocación con logout | Rechazo de credenciales ausentes, inválidas, vencidas o revocadas (plan alimenticio: TC-PLAN-SEC-01 y 02, PASS) |
 
 Los planes del catálogo son recursos compartidos: leer un plan activo no demuestra IDOR.
 La prueba de aislamiento debe usar un recurso privado o una asignación de otra cuenta.
@@ -154,7 +160,47 @@ con los anteriores:
 Usar caracteres especiales no vuelve malicioso un dato ni obliga a devolver `400`.
 La prueba negativa debe identificar la regla de validación que incumple.
 
+### AUT-SEC-05 — ejecución
+
+**Responsable:** Ariel Fernandez · **Frecuencia:** en cada cambio de serializers o vistas
+de completar comida/ejercicio y antes de cada release · **Versión:** API desplegada en
+Railway (`develop`) · **Fecha:** 14/10/2026 · **Resultado:** **FAIL**
+
+`POST /api/mi-plan-alimenticio/completar-comida/` con token válido de una cuenta de
+prueba (el token no se muestra). El plan de la cuenta no cambió tras las pruebas.
+
+| Payload | Respuesta obtenida | Evaluación |
+|---|---|---|
+| `{}` (falta `plan_comida_id`) | `400` JSON: "La comida no pertenece a tu plan alimenticio." | Rechaza, pero el mensaje no identifica la regla incumplida (campo requerido) |
+| `{"plan_comida_id":"abc"}` (tipo inválido) | **`500` con página HTML "Server Error"** | **Incumple:** debe ser `400` estructurado |
+| JSON mal formado | `400` JSON: "JSON parse error - Expecting value…" | Cumple: respuesta estructurada |
+
+**Bug:** un `plan_comida_id` no numérico provoca un error interno en lugar de un `400`
+de validación. **PENDIENTE** Issue en el repositorio del backend, corrección y re-ejecución.
+Con `DEBUG=False` no se exponen trazas, pero el error indica que la entrada no se valida
+antes de usarla.
+
+### Casos de seguridad de Mi Plan Alimenticio
+
+Ejecutados por Ariel Fernandez contra Railway; detalle en la hoja `S2_Plan` de la planilla.
+
+| Caso | Control | Resultado | Fecha |
+|---|---|---|---|
+| TC-PLAN-SEC-01 | Completar comida sin token | PASS: `401` "Las credenciales de autenticación no se proveyeron." | 13/10/2026 |
+| TC-PLAN-SEC-02 | Completar comida con token inválido | PASS: `401` "Token inválido." | 13/10/2026 |
+| TC-PLAN-SEC-03 | Completar una comida de otro plan | PASS: `400` "La comida no pertenece a tu plan alimenticio."; el plan propio no cambió | 10/10/2026 |
+| TC-SEC-S2-06 | Comunicación móvil solo por HTTPS | PASS (hoja `S2_Seguridad`) | 30/09/2026 |
+
+**Limitación:** TC-PLAN-SEC-03 usó una comida de otro plan con una sola cuenta;
+falta repetirlo con dos cuentas que tengan el mismo plan (aislamiento entre cuentas).
+
 **PENDIENTE:** vincular cada escenario con su caso ejecutado, frecuencia, versión,
+resultado y captura. Los códigos distintos no implican casos equivalentes.
+Las evidencias no deben contener credenciales ni datos de usuarios reales.
+
+## Publicación y cierre
+
+| Entregable | Acceso o pendiente |
 resultado y captura. Los códigos distintos no implican casos equivalentes.
 Las evidencias no deben contener credenciales ni datos de usuarios reales.
 
@@ -163,8 +209,8 @@ Las evidencias no deben contener credenciales ni datos de usuarios reales.
 | Entregable | Acceso o pendiente |
 |---|---|
 | Políticas y responsables | Publicados en esta página y en el documento del equipo |
-| Implementación y participación | [Historial móvil](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pulls) y [backend](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/Programador-Web-TSDWAD-C2025/pulls); PENDIENTE completar trazabilidad de controles |
-| Casos, resultados y capturas | Planilla oficial; PENDIENTE verificaciones finales |
+| Implementación y participación | [Historial móvil](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/pulls) y [backend](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/Programador-Web-TSDWAD-C2025/pulls). Mi Plan Alimenticio: PR #41 a #44 (Ariel Fernandez). PENDIENTE completar trazabilidad de controles |
+| Casos, resultados y capturas | Planilla oficial; AUT-SEC-05 y TC-PLAN-SEC-01 a 03 registrados arriba; PENDIENTE verificaciones finales |
 | Logs de auditoría | PENDIENTE implementación/verificación y muestra anonimizada |
 | Video explicativo | PENDIENTE enlace: autenticación móvil, recurso protegido, roles y acción permitida/denegada |
 | Kanban | PENDIENTE enlace definitivo; [milestone Sprint 2](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/milestone/2) disponible |
