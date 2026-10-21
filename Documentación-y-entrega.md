@@ -1,66 +1,26 @@
-# Documentación y entrega
+# Entrega y demostración
 
-[Inicio](Home) · [Documentación general](Documentación-general)
+[Inicio](Home) · [Sprint 2](Sprint-2) · [Testing](Testing)
 
-Checklist de cierre del **Sprint 2 · Evidencia 3**. Los documentos históricos
-del [Sprint 1](Sprint-1) tienen su propio apartado y no se usan como evidencia
-automática de la versión final. PENDIENTE identifica documentación por
-completar, revisar o vincular; no certifica ausencia o presencia de código.
+## Versión publicada
 
-## Sprint 1 · Antecedentes
-
-Consultar [documentos y entregables del Sprint 1](Sprint-1),
-[Testing Sprint 1](Testing-Sprint-1) y [Ciberseguridad Sprint 1](Ciberseguridad-Sprint-1).
-
-## Sprint 2 · Documentación del proyecto
-
-| Documento | Referencia disponible | Acciones|
-|---|---|---|
-| Presentación, arquitectura e instalación | [README](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp) y [Home](Home) | Actualizar si cambia la versión o el entorno |
-| Especificación IEEE 830 | [Documento del equipo](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit) | Actualizado |
-| Identidad visual | [Documento registrado](https://docs.google.com/document/d/1kr0aubSXeBxBL8iUS6k5N6zvKSnFim6EfBklBnnHtUE/edit?usp=sharing) |  
-| Ciberseguridad del incremento | [Plan, políticas y controles Sprint 2](Ciberseguridad-Sprint-2) | Publicados |
-| Plan de pruebas Sprint 2 | [PDF publicado por Ariel](https://drive.google.com/file/d/12Uc5AMsmBTP0BMrfM7q7eqs_0NcX2e3D/view) | Documento disponible; revisión de consistencia reservada para una etapa posterior |
-| Casos y evidencias | [Planilla nativa editable del Sprint 2](https://docs.google.com/spreadsheets/d/1GdLyngvUkjq4eWV24LxXn83cLdkSiwc7i22htZQwHVQ/edit) | Perfil actualizado; PENDIENTE evidencias faltantes y resolver FAIL registrado |
-| Reportes de Testing | [Reporte HTML, XML y capturas del 14/10/2026](Reportes-de-Testing-Sprint-2) | PUBLICADO|
-| Accesibilidad | [Apartado Sprint 2](Accesibilidad-Sprint-2) | ACC-01 ejecutado en Perfil; PENDIENTE Scanner/Issues ACC-02; auditoría ampliada por separado |
-| Appium · ampliación | [Apartado de Appium](Appium-Sprint-2) | Realizado |
-| Actas y bitácora del Sprint 2 | [Bitácora Sprint 2](Bitácora-de-Sprint-2) | Registros disponibles |
-| Trazabilidad | [Matriz, casos, historia e Issue](Trazabilidad-Sprint-2) | Perfil vinculado- Issues por código y versión final integrada |
-| Guía de despliegue y configuración | [Backend, HTTPS y APK](Despliegue-y-configuración) | Publicada|
-
-## Sprint 2 · Distribución y presentación
-
-| Entregable | Estado |
+| Recurso | Acceso |
 |---|---|
-| Backend HTTPS aprobado | Realizado validación final y documentación del despliegue |
-| APK firmado y descargable |Realizado|
-| Video grupal final de hasta 3 minutos | (https://drive.google.com/file/d/1xJZGW9pKqp-nSJgtLEQZ-prxEHADd1dv/view?usp=drive_link)|
-| Video explicativo de ciberseguridad | demostración de autenticación, recurso protegido y permisos; si se integra al video grupal |
-| Versión aprobada en main | ETAPA FINAL: integrar después del cierre documental y la validación |
-| Enlaces y permisos de lectura |Verificado y enviado para corrección |
+| Código de entrega | [Rama main](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/tree/main). |
+| Release Sprint 2 | [NutriApp v2.0.0](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/releases/tag/v2.0.0). |
+| Aplicación instalable | [Descargar NutriApp-v2.0.apk](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/releases/download/v2.0.0/NutriApp-v2.0.apk). |
+| Video del proyecto | [Demostración grupal](https://drive.google.com/file/d/1xJZGW9pKqp-nSJgtLEQZ-prxEHADd1dv/view?usp=drive_link). |
 
-El [video de navegación del Sprint 1](https://drive.google.com/file/d/1sPxGSkXx3gr8MmMe8ypwPvnBfQfO5mfR/view)
-y el [anexo de capturas registrado](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit)
-son antecedentes; no reemplazan el video ni las evidencias finales.
+## Documentación
 
-## Checklist documental
+- [Requisitos y diseño](Requisitos-y-diseño).
+- [Plan, casos y resultados de Testing](Testing).
+- [Políticas y controles de ciberseguridad](Ciberseguridad).
+- [Ceremonias Scrum](Bitácora).
+- [Funcionalidades e instalación](Funcionalidades-e-instalación).
 
-- [ ] Requisitos y documentación coinciden con la versión de entrega.
-- [ ] Se identifican pruebas sin ejecutar y limitaciones.
-- [ ] Cada caso ejecutado tiene resultado y captura en la planilla.
-- [ ] Los documentos finales tienen versión, fecha y ubicación accesible.
-- [ ] Actas y estimaciones se apoyan en registros reales del equipo.
-- [ ] Los enlaces permiten lectura a quienes evalúan.
-- [ ] No se publican contraseñas, tokens, claves de firma ni datos personales.
-- [ ] Se enlazan APK firmado, backend aprobado y video final.
+## Antecedentes del Sprint 1
 
-## Orden de cierre
+[Video de navegación](https://drive.google.com/file/d/1sPxGSkXx3gr8MmMe8ypwPvnBfQfO5mfR/view) y [documentación del incremento](Sprint-1).
 
-Primero se completa la documentación y se vinculan las evidencias disponibles. La
-aplicación se toma desde `develop`; login, sesión, logout y registro están integrados.
-Los resultados sin ejecutar no se convierten en PASS al actualizar documentos.
-El plan de pruebas de Ariel se conserva sin modificaciones en esta etapa.
-Al terminar se revisan integración a `main`, APK, release y videos.
-
-Última organización documental: 14/10/2026.
+Los resultados de la versión evaluada y las verificaciones pendientes se consultan en [Resultados y evidencias](Resultados-y-evidencias). La publicación del APK no sustituye el registro de sus pruebas de instalación y regresión.

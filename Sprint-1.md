@@ -1,32 +1,18 @@
 # Sprint 1 · Evidencia 2
 
-[Inicio](Home) · [Sprint 2](Sprint-2-‐Conexión-Backend,-CRUDs-y-Calidad)
+[Inicio](Home) · [Bitácora](Bitácora#sprint-1) · [Sprint 2](Sprint-2)
 
-## Objetivo
+## Objetivo y alcance
 
-Presentar la maqueta Android navegable de NutriApp, sus pantallas principales
-y contacto; revisar el modelo de datos y las APIs; definir las primeras
-pruebas y el plan de seguridad. El Sprint 1 es el antecedente del incremento
-funcional del Sprint 2, no una validación de su integración.
+Presentar la maqueta Android navegable de NutriApp: bienvenida, acceso, registro, dashboard, rutina, plan alimenticio, perfil y contacto. El incremento incluye la definición inicial de pruebas y seguridad y la revisión del modelo de datos y las APIs.
 
-Cierre indicado en la consigna: **15/09/2026, 23:59**.
+## Entregables
 
-## Documentación del sprint
-
-| Sección | Contenido |
+| Área | Documentación |
 |---|---|
-| [Testing](Testing-Sprint-1) | Plan inicial, casos manuales y evidencias históricas |
-| [Ciberseguridad](Ciberseguridad-Sprint-1) | Plan de seguridad, revisión del backend y elección de autenticación |
-| [Ceremonias y bitácora](Bitácora-de-documentación) | Planning, Daily, Review, Retrospective y estimaciones registradas |
-| [Requisitos e identidad visual](Documentación-general) | IEEE 830 y referencias compartidas del producto |
+| Aplicación | [Video de navegación](https://drive.google.com/file/d/1sPxGSkXx3gr8MmMe8ypwPvnBfQfO5mfR/view) y [anexos de pantallas](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit). |
+| Testing | [Plan inicial, casos manuales y resultados históricos](Testing#sprint-1). |
+| Ciberseguridad | [Análisis y políticas iniciales](Ciberseguridad#sprint-1). |
+| Proyecto | [Ceremonias Scrum](Bitácora#sprint-1) y [requisitos y diseño](Requisitos-y-diseño). |
 
-## Entregables y antecedentes
-
-- [Video de navegación del Sprint 1](https://drive.google.com/file/d/1sPxGSkXx3gr8MmMe8ypwPvnBfQfO5mfR/view).
-- [IEEE 830 y anexos de pantallas](https://docs.google.com/document/d/1bSTuPG_1N8pP4JD_YUiJMbZYOTMIuogm/edit).
-- Modelo relacional y script de base de datos de esta entrega: **PENDIENTE identificar la versión histórica y su enlace**.
-- Tag, release o commit de cierre del Sprint 1: **PENDIENTE registrar referencia**.
-
-Se preservan los registros históricos. Sus fechas, cifras y afirmaciones
-deben revisarse con el equipo si presentan inconsistencias; no se reescriben
-como resultados nuevos.
+Los resultados de esta etapa corresponden a la maqueta navegable. La integración funcional se desarrolla en el [Sprint 2](Sprint-2).

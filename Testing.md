@@ -1,97 +1,42 @@
-# Testing - NutriApp
+# Testing
 
-[Inicio](Home) · [Ciberseguridad](Ciberseguridad)
+[Inicio](Home) · [Automatización](Automatización) · [Accesibilidad](Accesibilidad) · [Resultados y evidencias](Resultados-y-evidencias)
 
-Punto de entrada único a la documentación de calidad, organizado por sprint.
+Las pruebas de NutriApp verifican los recorridos de la aplicación, las validaciones, el manejo de errores, la comunicación con la API y la accesibilidad.
 
-## Sprint 1 · Plan inicial y casos manuales
+## Documentación de pruebas
 
-Consultar [Testing Sprint 1](Testing-Sprint-1): plan de pruebas inicial,
-planilla histórica, capturas y referencias a bugs del primer incremento.
+| Recurso | Acceso y contenido |
+|---|---|
+| Plan de Pruebas | [Versión 2.0 · 14/10/2026](https://drive.google.com/file/d/1AIjCbKsKbHQCB_MQIkfpTEX9hDFltQ2r/view): alcance, estrategia y criterios de aceptación. Actualiza el Plan del Sprint 1. |
+| Test Cases y ejecuciones | [Planilla de casos, resultados y evidencias](https://docs.google.com/spreadsheets/d/1GdLyngvUkjq4eWV24LxXn83cLdkSiwc7i22htZQwHVQ/edit). |
+| Bugs | [Issues del proyecto](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/issues), con el caso que detecta el defecto y su seguimiento. |
+| Gestión | [Milestone Sprint 2](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/milestone/2) y [Projects](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/projects). Falta identificar el tablero Kanban específico. |
 
-## Sprint 2 · Automatización y validación del incremento
+El Plan conserva el estado documentado en su versión. Las ejecuciones posteriores se consultan en la planilla y en [Resultados y evidencias](Resultados-y-evidencias).
 
-Consultar [Testing Sprint 2](Testing-Sprint-2): mínimos de la aclaración
-docente, estrategia ampliada, planilla actualizada, reportes y trazabilidad.
-Accesos específicos: [Accesibilidad](Accesibilidad-Sprint-2) y
-[Appium como ampliación](Appium-Sprint-2).
+## Sprint 1
 
-## Objetivo y alcance
+Pruebas manuales de la maqueta navegable: acceso a pantallas, formularios y navegación de retorno. Se mantienen como antecedentes el [Plan inicial](https://drive.google.com/file/d/1Qos0cnZk1Lb0NkQ_ibW_BIWF8i_u8Hds/view?usp=sharing) y la [planilla original](https://docs.google.com/spreadsheets/d/1AW6dkT5VOpjQKgdY5jqfWcHJELs9N05n/edit?usp=sharing).
 
-Comprobar que los recorridos cumplen los requisitos, manejan los errores
-de forma comprensible y protegen el acceso a los datos.
+## Sprint 2
 
-El alcance incluye registro, autenticación y sesión; navegación; usuarios,
-roles y planes; perfil, alimentación y rutinas; persistencia; integración
-Android/API/base de datos; validaciones, errores de red y accesibilidad.
+Se amplían los casos del Sprint 1 para cubrir la integración con el backend, la persistencia, los datos inválidos y los errores de red. Se incorporan automatización por capas y revisiones de accesibilidad.
 
-La estrategia combina pruebas automatizadas, instrumentadas, manuales,
-de integración, de regresión y end-to-end con Appium.
-Una compilación correcta no equivale a aprobar casos ni a validar producción.
+La continuidad se registra mediante la relación entre historia, criterio de aceptación, caso y ejecución. Cada ejecución identifica fecha, versión, entorno, resultado obtenido y evidencia. Los casos automatizados agregan la capa y la referencia `Clase#método`.
 
-## Registro de casos y evidencias
+**Consolidación de la planilla pendiente:** el archivo actual todavía contiene pestañas separadas `S2_`. La organización prevista mantiene los casos por módulo y registra sus nuevas ejecuciones, conservando los resultados históricos. Esta actualización de la Wiki no modifica la planilla.
 
-Los resultados detallados se mantienen en las planillas y sus evidencias.
+## Automatización y accesibilidad
 
-Cada caso debe incluir ID, requisito o historia asociada, precondiciones,
-datos sintéticos, pasos, resultado esperado, resultado obtenido, estado,
-prioridad, ejecutor, fecha y evidencia.
+| Área | Consulta |
+|---|---|
+| Pruebas locales, red, UI y Appium | [Automatización](Automatización): alcance, código y forma de ejecución. |
+| Chequeos y revisión de pantallas | [Accesibilidad](Accesibilidad): resultados, hallazgos y seguimiento. |
+| Reportes por versión | [Resultados y evidencias](Resultados-y-evidencias). |
 
-Adjuntar capturas a la planilla, identificando versión/commit o APK, entorno
-y dispositivo. Para comportamientos que una captura no demuestra, como los
-anuncios de un lector de pantalla, complementar con observación registrada
-o grabación. No incluir credenciales, tokens ni datos personales reales.
+## Seguimiento
 
-Estados: PASS, FAIL o PENDIENTE. Conservar fallos y bloqueos; un caso sin
-ejecución no se considera aprobado.
+Los estados de ejecución son PASS, FAIL o PENDIENTE; una prueba bloqueada registra el motivo. Cada PASS requiere evidencia y cada defecto detectado se vincula con un Issue. La corrección se comprueba con una nueva ejecución, conservando el resultado anterior.
 
-## Cómo ejecutar los tests
-
-Requisitos del proyecto: JDK 17, SDK Android 33 y emulador o dispositivo
-API 24 o superior. Abrir el proyecto, sincronizar Gradle y configurar
-`local.properties` con `sdk.dir` apuntando al SDK local, sin credenciales.
-
-Desde la raíz del repositorio, en PowerShell:
-
-```powershell
-.\gradlew.bat testDebugUnitTest
-.\gradlew.bat connectedDebugAndroidTest
-```
-
-El primer comando ejecuta pruebas locales. El segundo necesita un dispositivo
-conectado y puede instalar componentes de prueba o limpiar datos: usar un
-dispositivo y cuentas de pruebas, no una sesión personal que se deba conservar.
-
-Reportes generados por Gradle: `app/build/reports/tests/` y
-`app/build/reports/androidTests/`. Publicar el reporte de la ejecución real,
-identificando versión, fecha y entorno; no declarar PASS si no se ejecutó.
-
-Postman/Newman forma parte de la estrategia ampliada. Cuando la colección
-v2.1 y el entorno estén publicados, su ejecución tendrá esta forma:
-
-```powershell
-newman run RUTA_COLECCION.json -e RUTA_ENTORNO.json
-```
-
-Las rutas son marcadores, no archivos ya disponibles. **PENDIENTE** vincular
-colección, entorno sin secretos y reportes. Appium tiene preparación propia
-en [su apartado](Appium-Sprint-2).
-
-## Documentación por completar
-
-Los documentos y estados se mantienen en cada sprint para evitar duplicados:
-[Sprint 1](Testing-Sprint-1) y [Sprint 2](Testing-Sprint-2). Verificar acceso
-docente a los reportes y al tablero. Los antecedentes del Sprint 1 no aprueban
-automáticamente el Sprint 2.
-
-## Condiciones de ejecución y cierre
-
-Utilizar cuentas y datos de pruebas. Acordar el entorno antes de ejecutar
-automatizaciones que creen o modifiquen datos remotos; no ejecutarlas contra
-producción sin un plan de datos y limpieza.
-
-Completar la regresión de la versión integrada, verificar persistencia y
-aislamiento entre cuentas, resolver fallos críticos y vincular requisitos,
-casos y evidencias. Las validaciones aún no ejecutadas permanecen pendientes.
-
-Consultar [Documentación y entrega](Documentación-y-entrega).
+El cierre documental requiere consolidar la planilla y su trazabilidad, respaldar los resultados faltantes y completar los Issues de bugs y accesibilidad. Los responsables y la autoría se mantienen en la planilla y en GitHub.
