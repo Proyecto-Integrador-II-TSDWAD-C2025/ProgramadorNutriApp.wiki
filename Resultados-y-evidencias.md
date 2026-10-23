@@ -16,7 +16,7 @@ Resumen de las ejecuciones documentadas de NutriApp. Los resultados se organizan
 
 ## Pruebas manuales y accesibilidad
 
-Los casos, las capturas y los resultados por módulo se consultan en la [planilla de Test Cases](https://docs.google.com/spreadsheets/d/1GdLyngvUkjq4eWV24LxXn83cLdkSiwc7i22htZQwHVQ/edit). El [Plan versión 2.0](https://drive.google.com/file/d/1AIjCbKsKbHQCB_MQIkfpTEX9hDFltQ2r/view) registra un corte histórico de 73 casos: 65 PASS, 7 PENDIENTE y 1 FAIL. Es un resumen documental de fechas y versiones diferentes, no una ejecución única de la aplicación completa.
+Los casos, las capturas y los resultados por módulo se consultan en la [planilla de Test Cases actualizada](https://docs.google.com/spreadsheets/d/1jROUIgWU2UAcb8CTxx8KyAFsOnX4D8tRz8Q8vH4-0To/edit). El [Plan versión 2.0](https://drive.google.com/file/d/1AIjCbKsKbHQCB_MQIkfpTEX9hDFltQ2r/view) registra un corte histórico de 73 casos: 65 PASS, 7 PENDIENTE y 1 FAIL. Es un resumen documental de fechas y versiones diferentes, no una ejecución única de la aplicación completa.
 
 Se conserva el FAIL de accesibilidad de Guía en video y el pendiente de falla del recurso multimedia. Los hallazgos y las revisiones de Scanner y TalkBack se reúnen en [Accesibilidad](Accesibilidad).
 

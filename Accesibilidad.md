@@ -2,7 +2,7 @@
 
 [Testing](Testing) · [Automatización](Automatización) · [Resultados y evidencias](Resultados-y-evidencias)
 
-La revisión de accesibilidad de NutriApp combina chequeos automáticos y evaluación de las pantallas. Los casos se registran en la [planilla del proyecto](https://docs.google.com/spreadsheets/d/1GdLyngvUkjq4eWV24LxXn83cLdkSiwc7i22htZQwHVQ/edit).
+La revisión de accesibilidad de NutriApp combina chequeos automáticos y evaluación de las pantallas. Los casos se registran en la [planilla actualizada del proyecto](https://docs.google.com/spreadsheets/d/1jROUIgWU2UAcb8CTxx8KyAFsOnX4D8tRz8Q8vH4-0To/edit).
 
 ## Criterios de revisión
 

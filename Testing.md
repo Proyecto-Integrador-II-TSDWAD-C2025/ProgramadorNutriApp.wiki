@@ -9,7 +9,7 @@ Las pruebas de NutriApp verifican los recorridos de la aplicación, las validaci
 | Recurso | Acceso y contenido |
 |---|---|
 | Plan de Pruebas | [Versión 2.0 · 14/10/2026](https://drive.google.com/file/d/1AIjCbKsKbHQCB_MQIkfpTEX9hDFltQ2r/view): alcance, estrategia y criterios de aceptación. Actualiza el Plan del Sprint 1. |
-| Test Cases y ejecuciones | [Planilla de casos, resultados y evidencias](https://docs.google.com/spreadsheets/d/1GdLyngvUkjq4eWV24LxXn83cLdkSiwc7i22htZQwHVQ/edit). |
+| Test Cases y ejecuciones | [Planilla actualizada de casos, resultados y evidencias](https://docs.google.com/spreadsheets/d/1jROUIgWU2UAcb8CTxx8KyAFsOnX4D8tRz8Q8vH4-0To/edit) · revisión del 22/10/2026. |
 | Bugs | [Issues del proyecto](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/issues), con el caso que detecta el defecto y su seguimiento. |
 | Gestión | [Milestone Sprint 2](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/milestone/2) y [Projects](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/projects). Falta identificar el tablero Kanban específico. |
 
@@ -25,7 +25,7 @@ Se amplían los casos del Sprint 1 para cubrir la integración con el backend, l
 
 La continuidad se registra mediante la relación entre historia, criterio de aceptación, caso y ejecución. Cada ejecución identifica fecha, versión, entorno, resultado obtenido y evidencia. Los casos automatizados agregan la capa y la referencia `Clase#método`.
 
-**Consolidación de la planilla pendiente:** el archivo actual todavía contiene pestañas separadas `S2_`. La organización prevista mantiene los casos por módulo y registra sus nuevas ejecuciones, conservando los resultados históricos. Esta actualización de la Wiki no modifica la planilla.
+La planilla actualizada reúne los casos por módulo y mantiene la continuidad entre Sprint 1 y Sprint 2, con resultados históricos, nuevas ejecuciones y enlaces a las evidencias. Los casos pendientes o bloqueados indican su motivo.
 
 ## Automatización y accesibilidad
 
@@ -39,4 +39,4 @@ La continuidad se registra mediante la relación entre historia, criterio de ace
 
 Los estados de ejecución son PASS, FAIL o PENDIENTE; una prueba bloqueada registra el motivo. Cada PASS requiere evidencia y cada defecto detectado se vincula con un Issue. La corrección se comprueba con una nueva ejecución, conservando el resultado anterior.
 
-El cierre documental requiere consolidar la planilla y su trazabilidad, respaldar los resultados faltantes y completar los Issues de bugs y accesibilidad. Los responsables y la autoría se mantienen en la planilla y en GitHub.
+El cierre documental requiere completar los casos pendientes, respaldar los resultados faltantes y verificar las correcciones de bugs y accesibilidad. Los responsables y la autoría se mantienen en la planilla y en GitHub.

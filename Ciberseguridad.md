@@ -48,6 +48,6 @@ La documentación registra logs de errores internos del backend. Falta acreditar
 
 ### Pruebas y seguimiento
 
-Los casos de seguridad, responsables y frecuencias se conservan en la [planilla del proyecto](https://docs.google.com/spreadsheets/d/1GdLyngvUkjq4eWV24LxXn83cLdkSiwc7i22htZQwHVQ/edit). El [resumen de resultados y defectos](Resultados-y-evidencias) incluye el FAIL de `AUT-SEC-05` y los hallazgos pendientes de gestionar.
+Los casos de seguridad, responsables y frecuencias se conservan en la [planilla actualizada del proyecto](https://docs.google.com/spreadsheets/d/1jROUIgWU2UAcb8CTxx8KyAFsOnX4D8tRz8Q8vH4-0To/edit). El [resumen de resultados y defectos](Resultados-y-evidencias) incluye el FAIL de `AUT-SEC-05` y los hallazgos pendientes de gestionar.
 
 Quedan por completar las evidencias de aislamiento entre dos cuentas con el mismo plan, la correspondencia de los validadores con la política de contraseñas, la revisión de dependencias y la muestra de auditoría. La demostración del proyecto se encuentra en [Entrega y demostración](Documentación-y-entrega).
