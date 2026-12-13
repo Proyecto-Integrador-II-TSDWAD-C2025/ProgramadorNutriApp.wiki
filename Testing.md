@@ -12,6 +12,7 @@ Las pruebas de NutriApp verifican los recorridos de la aplicación, las validaci
 | Test Cases y ejecuciones | [Planilla actualizada de casos, resultados y evidencias](https://docs.google.com/spreadsheets/d/1jROUIgWU2UAcb8CTxx8KyAFsOnX4D8tRz8Q8vH4-0To/edit) · revisión del 22/10/2026. |
 | Bugs | [Issues del proyecto](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/issues), con el caso que detecta el defecto y su seguimiento. |
 | Gestión | [Milestone Sprint 2](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/milestone/2) y [Projects](https://github.com/Proyecto-Integrador-II-TSDWAD-C2025/ProgramadorNutriApp/projects). Falta identificar el tablero Kanban específico. |
+| Andreoli Fernando Ciberseguridad Final | [Andreoli Fernando Ciberseguridad Final](https://docs.google.com/document/d/1cR6VMsDcbYukCAljzyb7h_UUjz423c2FKvUR-92YeDs/edit?tab=t.0#heading=h.rkvcxgl1uogm): Estrategia y Arquitectura de Ciberseguridad — NutriApp - Andreoli Fernando |
 
 El Plan conserva el estado documentado en su versión. Las ejecuciones posteriores se consultan en la planilla y en [Resultados y evidencias](Resultados-y-evidencias).
 
@@ -34,6 +35,7 @@ La planilla actualizada reúne los casos por módulo y mantiene la continuidad e
 | Pruebas locales, red, UI y Appium | [Automatización](Automatización): alcance, código y forma de ejecución. |
 | Chequeos y revisión de pantallas | [Accesibilidad](Accesibilidad): resultados, hallazgos y seguimiento. |
 | Reportes por versión | [Resultados y evidencias](Resultados-y-evidencias). |
+
 
 ## Seguimiento
 
