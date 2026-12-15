@@ -21,6 +21,8 @@ El [documento de seguridad del proyecto](https://docs.google.com/document/d/1Gc7
 | Datos personales y de salud | Filtrado por cuenta y pertenencia de los recursos. | En cada PR que afecte Perfil o Planes. |
 | Acceso por roles | Permisos del backend y visibilidad de acciones en la interfaz. | Semanal durante la integración. |
 | Registros de seguridad | Eventos relevantes sin contraseñas, tokens ni datos privados innecesarios. | Semanal y antes de cada entrega. |
+| Estrategia y Arquitectura de Ciberseguridad - Para el Final | [Estrategia y Arquitectura de Ciberseguridad](https://docs.google.com/document/d/1cR6VMsDcbYukCAljzyb7h_UUjz423c2FKvUR-92YeDs/edit?tab=t.0#heading=h.rkvcxgl1uogm) |
+
 
 Las asignaciones de responsables se mantienen en el documento de seguridad y en los casos de la planilla.
 
